@@ -1,5 +1,7 @@
 Welcome to the Regards wiki!
 
+This program has been writen with Ubuntu 14.04, CodeLite 9.1 and GCC 4.8.
+
 You need the intel sdk opencl to be installed => Intel SDK for ocl applications 2014 Ubuntu 5.0.0.43 x64.
 
 In order to compile the project, you need this external Library
