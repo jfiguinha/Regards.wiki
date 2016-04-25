@@ -16,8 +16,6 @@ In order to compile the project, you need this external Library
 - SDL2-2.0.3
 - wxsvg-1.5.4
 - wxWidgets-3.0.2
-- lib cairo
-- lib openGL
 
 All this Library need to be in this folder : libextern
 
