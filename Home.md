@@ -2,21 +2,24 @@ Welcome to the Regards wiki!
 
 This program has been writen with Linux 19.1, CodeLite 12.11 and GCC 7.
 
-//******************************************************************************************************************************************************************
+//**************************************************************************************************************
 //Installation Wiki Windows
-//******************************************************************************************************************************************************************
+//*************************************************************************************************************
 
 Compilation under Windows :
-1 - Install MSYS 2
+**1 - Install MSYS 2**
 Download and MSYS :
 http://www.msys2.org/
-2 - Install Compiler :
+
+**2 - Install Compiler **:
 Open MSYS2 Shell and Execute :
 pacman -Syuu
-3 Close the MSYS2 shell once you're asked to And Reopen MSYS2
+
+**3 Close the MSYS2 shell once you're asked to And Reopen MSYS2**
 Execute :
 pacman -Syuu
-4 - Install Base Developpement Tools :
+
+**4 - Install Base Developpement Tools :**
 pacman -S --needed base-devel mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake
 pacman -S yasm
 pacman -S nasm
@@ -26,21 +29,21 @@ pacman -S openEXR
 pacman -S git
 pacman -S autotools
 
-5 - Install OpenGL Extension and Lib
+**5 - Install OpenGL Extension and Lib**
 pacman -S freeglut
 
-6 - Download and Install CodeLite
+**6 - Download and Install CodeLite**
 https://codelite.org/
 
-7 - Download OpenCL SDK from Amd :
+**7 - Download OpenCL SDK from Amd :**
 APP SDK :
 https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
 Install it and remove all OpenGL lib and include
 
-8 - Download Regards source code from git :
+**8 - Download Regards source code from git :**
 https://github.com/jfiguinha/Regards/tree/master
 
-9 - Compilation of all libextern
+**9 - Compilation of all libextern**
 Go to libextern folder
 
 Compile exiv2-0.26 : 
@@ -106,20 +109,22 @@ Compile libexif
 Enter into libexif
 Tape ./configure
 
-10 - Compilation of Regards
+**10 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
-//******************************************************************************************************************************************************************
+//*************************************************************************************************************
 //Installation Wiki Mac OS
-//******************************************************************************************************************************************************************
+//**************************************************************************************************************
 
-1 - Install and open Xcode
-2 - Install Xcode extension
-3 - Install Homebrew
+**1 - Install and open Xcode**
+
+**2 - Install Xcode extension**
+
+**3 - Install Homebrew**
 https://brew.sh/index_fr.html
 
-4 - Install and Update package
+**4 - Install and Update package**
 Open a Terminal :
 brew update
 brew upgrade
@@ -129,15 +134,15 @@ brew install git
 brew install libexif
 brew install fftw --with-openmp --without-fortran
 
-5 - Download and Install CodeLite
+**5 - Download and Install CodeLite**
 https://codelite.org/
 Open CodeLite
 Start Wizard to find C++ compiler
 
-6 - Download Regards and Libextern source code :
+**6 - Download Regards and Libextern source code :**
 git clone https://github.com/jfiguinha/Regards/tree/master
 
-7 - Compilation of all libextern
+**7 - Compilation of all libextern**
 Open a Terminal and Go to libextern folder
 
 Compile libaom-master
@@ -206,7 +211,7 @@ Enter into x265_2.5/source folder
 Tape cmake ../source
 And make
 
-8 - Open Regards Project
+**8 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set llvm as default compiler for MinGW 64 bit Compilers
@@ -220,20 +225,22 @@ include path:
 lib path :
 /usr/local/opt/llvm/lib;/usr/local/opt/openexr/lib;/usr/local/opt/ilmbase/lib;/usr/local/opt/glib/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library;/usr/lib/system
 
-9 - Compilation of Regards
+**9 - Compilation of Regards**
 
 Compile under RegardsViewer_exe RegardsViewer_Mac Project
 
 
-//******************************************************************************************************************************************************************
+//**************************************************************************************************************
 //Installation Wiki Linux Mint
-//******************************************************************************************************************************************************************
+//**************************************************************************************************************
 
-1 - Open a terminal
+**1 - Open a terminal**
 Run this command to be up to date
 sudo apt-get update
 sudo apt-get upgrade
-2 - Install Compiler and library tools :
+
+**2 - Install Compiler and library tools :**
+
 sudo apt-get install gcc
 sudo apt-get install g++
 sudo apt-get install build-essential
@@ -253,18 +260,18 @@ sudo apt-get install libglew-dev
 sudo apt-get install libopenexr-dev
 sudo apt-get install libfftw3-dev
 
-3 - Download and Install CodeLite
+**3 - Download and Install CodeLite**
 https://codelite.org/
 
-4 - Download OpenCL SDK from Amd :
+**4 - Download OpenCL SDK from Amd :**
 APP SDK :
 https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
 
-5 - Download Regards from github :
+**5 - Download Regards from github :**
 Source Code :
 git clone https://github.com/jfiguinha/Regards/tree/master
 
-6 - Compilation of all libextern
+**6 - Compilation of all libextern**
 Go to libextern folder
 
 Compile libaom-master
@@ -327,7 +334,7 @@ Compile x265_2.5
 Enter into x265_2.5/build/linux folder
 Tape ./multilib.sh
 
-7 - Open Regards Project
+**7 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
@@ -337,7 +344,7 @@ Include Path :
 Lib Path :
 /opt/AMDAPPSDK-3.0/lib
 
-8 - Compilation of Regards
+**8 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_linux Project
