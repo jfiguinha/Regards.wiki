@@ -9,10 +9,15 @@ sudo apt-get upgrade
 ## **2 - Install Compiler and library tools :**
 
 sudo apt-get install gcc
+
 sudo apt-get install g++
+
 sudo apt-get install build-essential
+
 sudo apt-get install cmake
+
 sudo apt-get install binutils-gold
+
 sudo apt-get install yasm
 sudo apt-get install nasm
 sudo apt-get install libpango-1.0
@@ -53,7 +58,7 @@ And make
 
 ### Compile fftw-3.3.8 : 
 Enter into fftw-3.3.8 folder
-Tape ./configure
+Tape ./configure --enable-float
 And make
 
 ### Compile ffmpeg-4.1
