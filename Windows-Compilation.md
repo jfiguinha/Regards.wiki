@@ -1,7 +1,8 @@
 # Installation Wiki Windows
 
 ## Compilation under Windows :
-**1 - Install MSYS 2**
+
+## **1 - Install MSYS 2**
 Download and MSYS :
 http://www.msys2.org/
 
