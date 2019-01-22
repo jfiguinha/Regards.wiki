@@ -68,8 +68,8 @@ And make
 
 ### Compile heif-master
 Enter into heif-master folder
-Tape cmake ../heif-master
-And make
+Tape cmake ../srcs
+make CXX_FLAGS="-std=gnu++11"
 
 ### Compile jasper-1.900.1
 Enter into jasper-1.900.1 folder
