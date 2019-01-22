@@ -111,7 +111,7 @@ Tape ./configure
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
-#Installation Wiki Mac OS
+# Installation Wiki Mac OS
 
 ## **1 - Install and open Xcode**
 
