@@ -6,7 +6,7 @@
 Download and MSYS :
 http://www.msys2.org/
 
-## **2 - Install Compiler **:
+## **2 - Install Compiler : **
 Open MSYS2 Shell and Execute :
 pacman -Syuu
 
