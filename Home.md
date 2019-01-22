@@ -2,9 +2,7 @@ Welcome to the Regards wiki!
 
 This program has been writen with Linux 19.1, CodeLite 12.11 and GCC 7.
 
-//**************************************************************************************************************
-//# Installation Wiki Windows
-//*************************************************************************************************************
+# Installation Wiki Windows
 
 ## Compilation under Windows :
 **1 - Install MSYS 2**
@@ -113,9 +111,7 @@ Tape ./configure
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
-//*************************************************************************************************************
 #Installation Wiki Mac OS
-//**************************************************************************************************************
 
 ## **1 - Install and open Xcode**
 
@@ -229,10 +225,7 @@ lib path :
 
 Compile under RegardsViewer_exe RegardsViewer_Mac Project
 
-
-//**************************************************************************************************************
 # Installation Wiki Linux Mint
-//**************************************************************************************************************
 
 ## **1 - Open a terminal**
 Run this command to be up to date
