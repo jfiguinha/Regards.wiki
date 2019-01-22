@@ -48,7 +48,7 @@ and make install
 
 ### Compile exiv2-0.26 : 
 Enter into exiv2-0.26 folder
-Tape ./configure
+Tape ./configure --enable-video --enable-webready
 And make
 
 ### Compile fftw-3.3.8 : 
