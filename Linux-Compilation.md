@@ -19,18 +19,30 @@ sudo apt-get install cmake
 sudo apt-get install binutils-gold
 
 sudo apt-get install yasm
+
 sudo apt-get install nasm
+
 sudo apt-get install libpango-1.0
+
 sudo apt-get install libwebkit-dev
+
 sudo apt-get install freeglut3
+
 sudo apt-get install freeglut3-dev
+
 sudo apt-get install mesa-common-dev
+
 sudo apt-get install git
+
 sudo apt-get install libturbojpeg-dev
+
 sudo apt-get install libSDL2-dev
+
 sudo apt-get install libglew-dev
+
 sudo apt-get install libopenexr-dev
-sudo apt-get install libfftw3-dev
+
+sudo apt-get install libcurl4-openssl-dev
 
 ## **3 - Download and Install CodeLite**
 [codelite](https://codelite.org/)
