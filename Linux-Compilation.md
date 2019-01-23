@@ -44,6 +44,8 @@ sudo apt-get install libopenexr-dev
 
 sudo apt-get install libcurl4-openssl-dev
 
+sudo apt-get install libssh-dev
+
 ## **3 - Download and Install CodeLite**
 [codelite](https://codelite.org/)
 
