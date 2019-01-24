@@ -24,19 +24,11 @@ sudo apt-get install nasm
 
 sudo apt install autoconf
 
-sudo apt-get install autotools-dev
-
-sudo apt-get install automake
-
 sudo apt-get install libexif-dev
 
 sudo apt install libgtk-3-dev
 
-sudo apt-get install libpango-1.0
-
 sudo apt-get install libwebkitgtk-3.0-dev
-
-sudo apt-get install freeglut3
 
 sudo apt-get install freeglut3-dev
 
@@ -46,7 +38,7 @@ sudo apt-get install git
 
 sudo apt-get install libturbojpeg-dev
 
-sudo apt-get install libSDL2-dev
+sudo apt-get install libsdl2-dev
 
 sudo apt-get install libglew-dev
 
