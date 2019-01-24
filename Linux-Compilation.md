@@ -22,6 +22,8 @@ sudo apt-get install yasm
 
 sudo apt-get install nasm
 
+sudo apt install autoconf
+
 sudo apt-get install libexif-dev
 
 sudo apt-get install libpango-1.0
