@@ -34,7 +34,7 @@ sudo apt install libgtk-3-dev
 
 sudo apt-get install libpango-1.0
 
-sudo apt-get install libwebkit-dev
+sudo apt-get install libwebkitgtk-3.0-dev
 
 sudo apt-get install freeglut3
 
