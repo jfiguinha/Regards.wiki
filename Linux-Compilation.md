@@ -60,13 +60,13 @@ sudo apt-get install libva-dev
 
 sudo apt install libwebp-dev
 
-sudo apt install ocl-icd-opencl-dev
-
-sudo apt install opencl-headers
-
 ## **3 - Download and Install CodeLite**
 
 [codelite](https://codelite.org/)
+
+## **4 - Download and Install AMD SDK**
+
+[AMD APP SDK](https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/)
 
 ## **5 - Download Regards from github :**
 
