@@ -36,7 +36,7 @@ sudo apt-get install freeglut3-dev
 
 sudo apt-get install mesa-common-dev
 
-sudo apt install mesa-opencl-icd-dev
+sudo apt install mesa-opencl-icd
 
 sudo apt-get install git
 
