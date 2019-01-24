@@ -54,6 +54,8 @@ sudo apt-get install liblzma-dev
 
 sudo apt-get install libva-dev
 
+sudo apt install libwebp-dev
+
 ## **3 - Download and Install CodeLite**
 [codelite](https://codelite.org/)
 
@@ -106,11 +108,6 @@ And make
 ### Compile libmng-2.0.3
 Enter into libmng-2.0.3 folder
 Tape ./configure
-And make
-
-### Compile libwebp-0.6.0
-Enter into libwebp-0.6.0 folder
-Tape cmake ../libwebp-0.6.0
 And make
 
 ### **Compile MediaInfo_DLL_GNU_FromSource**
