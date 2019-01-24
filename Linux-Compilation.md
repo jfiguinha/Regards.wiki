@@ -3,7 +3,9 @@
 
 ## **1 - Open a terminal**
 Run this command to be up to date
+
 sudo apt-get update
+
 sudo apt-get upgrade
 
 ## **2 - Install Compiler and library tools :**
@@ -138,9 +140,7 @@ On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
 Change option for this compiler under advanced Panel
 Include Path : 
-/opt/AMDAPPSDK-3.0/include;/usr/include/OpenEXR;/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/libxml2
-Lib Path :
-/opt/AMDAPPSDK-3.0/lib
+/usr/include/OpenEXR;/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/libxml2
 
 ## **8 - Compilation of Regards**
 
