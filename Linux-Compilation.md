@@ -50,6 +50,10 @@ sudo apt-get install libssh-dev
 
 sudo apt-get install libexpat-dev
 
+sudo apt-get install liblzma-dev
+
+sudo apt-get install libva-dev
+
 ## **3 - Download and Install CodeLite**
 [codelite](https://codelite.org/)
 
