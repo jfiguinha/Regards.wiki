@@ -122,9 +122,8 @@ Tape ./configure
 And make
 
 ### **Compile MediaInfo_DLL_GNU_FromSource**
-Enter MediaInfo_DLL_GNU_FromSource/MediaInfoLib/Project/GNU Folder
-Tape ./configure
-And make
+Enter MediaInfo_DLL_GNU_FromSource Folder
+Tape ./SO_compile.sh
 
 ### **Compile wxWidgets-master**
 Enter into wxWidgets-master folder
