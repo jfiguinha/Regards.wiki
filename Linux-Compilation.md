@@ -102,6 +102,7 @@ And make
 
 ### Compile heif-master
 Enter into heif-master folder
+Enter into srcs folder
 Tape cmake ../srcs
 make CXX_FLAGS="-std=gnu++11"
 
