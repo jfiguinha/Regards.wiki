@@ -132,8 +132,8 @@ Tape ./configure --enable-libaom
 And make
 
 ### Compile heif-master
-Enter into heif-master folder
-Tape cmake -G "MSYS Makefiles" ../heif-master
+Enter into heif-master/srcs folder
+Tape cmake -G "MSYS Makefiles" ../srcs 
 And make
 
 ### Compile jasper-1.900.1
