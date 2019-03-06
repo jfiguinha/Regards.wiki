@@ -16,9 +16,15 @@ Enter into libextern/libmng-2.0.3 and rename config_win32.h to config.h
 
 Enter into Otherlib/libbpg and rename config_win32.h to config.h
 
+Compilation WxWidget
+
 Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
 
 Compile project in Debug and Release in x64
+
+Compilation Heif-Master
+
+Enter into libextern\heif-master\build and Run cmake_MSVS2017_Win64.bat
 
 Open RegardsViewer.sln
 
