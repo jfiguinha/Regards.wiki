@@ -23,9 +23,21 @@ Into External Librarie, MediaInfo
 Change compiler and SDK For MediaInfoLib and Zenlib 
 SDK = > 7.1
 Compiler => Visual Studio 14 Windows XP Compatible
+
 Into MediaInfoLib/References Add zlib Project
+
 Delete zlibstat References
 
+Enter into libextern\x265_2.5\build\vc15-x86_64
+
+Run make-solutions.bat
+
+Open x265.sln
+
+Change project settings : 
+
+SDK = > 7.1
+Compiler => Visual Studio 14 Windows XP Compatible
 
 ## **1 - Install MSYS 2**
 Download and MSYS :
