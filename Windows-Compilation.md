@@ -10,9 +10,11 @@ Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
 Clone GIT into a new folder
 
-Decompress file in libextern/libmng-2.0.3 and libextern/MediaInfo_DLL_GNU_FromSource Folder
+Decompress file in libextern/libmng-2.0.3, libextern/jasper and libextern/MediaInfo_DLL_GNU_FromSource Folder
 
 Enter into libextern/libmng-2.0.3 and rename config_win32.h to config.h
+
+Enter into libextern/jasper and copy jasper.vcxproj and jasper.vcxproj.filters into src/libjasper
 
 Enter into Otherlib/libbpg and rename config_win32.h to config.h
 
