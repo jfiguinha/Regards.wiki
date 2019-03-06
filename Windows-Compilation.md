@@ -2,11 +2,11 @@
 
 ## Compilation under Windows : 
 
-## **1 - Visual Studio Compilation **
+## **Compilation with Visual Studio 2017 Community **
 
 Install Tortoise GIT
 
-Install Visual Studio 2017 Community
+Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
 Clone GIT into a new folder
 
@@ -79,6 +79,8 @@ Copy libextern\libjpeg-turbo-1.5.1\bin\x64\turbojpeg.dll into x64\Debug and x64\
 Copy From AMD APP SDK glut64.dll into into x64\Debug and x64\Release
 
 Copy libextern\x265_2.5\build\vc15-x86_64\Release\libx265.dll into x64\Debug and x64\Release
+
+## **Compilation with GCC and MSYS 2**
 
 ## **1 - Install MSYS 2**
 Download and MSYS :
