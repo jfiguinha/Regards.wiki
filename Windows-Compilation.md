@@ -26,17 +26,15 @@ Compilation Heif-Master
 
 Enter into libextern\heif-master\build and Run cmake_MSVS2017_Win64.bat
 
-Compile project in Debug and Release in x64
-
 Open heif.sln
 
 Change into all project
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
 
-Compilation RegardsViewer
+Compile project in Debug and Release in x64
 
-Open RegardsViewer.sln
+Compilation LibMediaInfo
 
 Into External Librarie, MediaInfo
 
@@ -44,20 +42,43 @@ Change compiler and SDK For MediaInfoLib and Zenlib
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
 
-Into MediaInfoLib/References Add zlib Project
+Compilation x265
 
-Delete zlibstat References
+Open x265.sln
 
 Enter into libextern\x265_2.5\build\vc15-x86_64
 
 Run make-solutions.bat
 
-Open x265.sln
-
 Change project settings : 
 
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
+
+Compilation RegardsViewer
+
+Open RegardsViewer.sln
+
+Into MediaInfoLib/References Add zlib Project
+
+Delete zlibstat References
+
+Compile Project in Debug and Release Mode
+
+Copy Regards\Resources into x64\Debug
+Copy Regards\Resources into x64\Release
+
+Copy all dll libextern\ffmpeg-4.1\bin into x64\Debug and x64\Release
+
+Copy libextern\fftw-3.3.8\lib\ into x64\Debug and x64\Release
+
+Copy libextern\heif_master\lib\heif_shared.dll into x64\Debug and x64\Release
+
+Copy libextern\libjpeg-turbo-1.5.1\bin\x64\turbojpeg.dll into x64\Debug and x64\Release
+
+Copy From AMD APP SDK glut64.dll into into x64\Debug and x64\Release
+
+Copy libextern\x265_2.5\build\vc15-x86_64\Release\libx265.dll into x64\Debug and x64\Release
 
 ## **1 - Install MSYS 2**
 Download and MSYS :
