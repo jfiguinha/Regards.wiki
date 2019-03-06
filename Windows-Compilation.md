@@ -121,12 +121,12 @@ Go to libextern folder
 
 ### Compile exiv2-0.26 : 
 Enter into exiv2-0.26 folder
-Tape ./configure
+Tape ./configure --enable-video
 And make
 
 ### Compile ffmpeg-4.1
 Enter into ffmpeg-4.1 folder
-Tape ./configure
+Tape ./configure --enable-libaom
 And make
 
 ### Compile heif-master
