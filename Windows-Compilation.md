@@ -16,13 +16,17 @@ Enter into libextern/libmng-2.0.3 and rename config_win32.h to config.h
 
 Enter into Otherlib/libbpg and rename config_win32.h to config.h
 
+Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
+
+Compile project in Debug and Release in x64
+
 Open RegardsViewer.sln
 
 Into External Librarie, MediaInfo
 
 Change compiler and SDK For MediaInfoLib and Zenlib 
 SDK = > 7.1
-Compiler => Visual Studio 14 Windows XP Compatible
+Compiler => Visual Studio 2015 Windows XP Compatible
 
 Into MediaInfoLib/References Add zlib Project
 
@@ -37,7 +41,7 @@ Open x265.sln
 Change project settings : 
 
 SDK = > 7.1
-Compiler => Visual Studio 14 Windows XP Compatible
+Compiler => Visual Studio 2015 Windows XP Compatible
 
 ## **1 - Install MSYS 2**
 Download and MSYS :
