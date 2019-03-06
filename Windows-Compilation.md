@@ -26,6 +26,16 @@ Compilation Heif-Master
 
 Enter into libextern\heif-master\build and Run cmake_MSVS2017_Win64.bat
 
+Compile project in Debug and Release in x64
+
+Open heif.sln
+
+Change into all project
+SDK = > 7.1
+Compiler => Visual Studio 2015 Windows XP Compatible
+
+Compilation RegardsViewer
+
 Open RegardsViewer.sln
 
 Into External Librarie, MediaInfo
