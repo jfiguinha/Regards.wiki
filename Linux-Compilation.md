@@ -74,6 +74,8 @@ Source Code :
 
 git clone https://github.com/jfiguinha/Regards/tree/master
 
+Decompress file under libextern/libmng-2.0.3/libmng-2.0.3.tar.xz and libextern/MediaInfo_DLL_GNU_FromSource
+
 ## **6 - Compilation of all libextern**
 
 Go to libextern folder
