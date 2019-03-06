@@ -2,7 +2,7 @@
 
 ## Compilation under Windows : 
 
-## **Compilation with Visual Studio 2017 Community **
+## Compilation with Visual Studio 2017 Community
 
 Install Tortoise GIT
 
