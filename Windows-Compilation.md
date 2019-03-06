@@ -1,6 +1,20 @@
 # Installation Wiki Windows
 
-## Compilation under Windows :
+## Compilation under Windows : 
+
+## **1 - Visual Studio Compilation **
+
+Install Tortoise GIT
+
+Install Visual Studio 2017 Community
+
+Clone GIT into a new folder
+
+Decompress file in libextern/libmng-2.0.3 and libextern/MediaInfo_DLL_GNU_FromSource Folder
+
+Enter into libextern/libmng-2.0.3 and rename config_win32.h to config.h
+
+Enter into Otherlib/libbpg and rename config_win32.h to config.h
 
 ## **1 - Install MSYS 2**
 Download and MSYS :
