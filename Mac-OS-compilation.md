@@ -36,7 +36,7 @@ and make install
 
 ### Compile exiv2-0.26 : 
 Enter into exiv2-0.26 folder
-Tape ./configure
+Tape ./configure --enable-video
 And make
 
 ### Compile ffmpeg-4.1
