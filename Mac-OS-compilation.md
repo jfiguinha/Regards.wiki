@@ -31,8 +31,9 @@ Open a Terminal and Go to libextern folder
 Decompress file under libextern/libmng-2.0.3, libextern/jasper-1.900.1 and libextern/MediaInfo_DLL_GNU_FromSource
 
 ### Compile libaom-master
-Enter into libaom-master/libaom folder
-Tape cmake path/to/aom
+Create a new folder libaom on libextern folder
+Enter into libaom folder
+Tape cmake ../libaom-master/aom
 And make
 and make install
 
