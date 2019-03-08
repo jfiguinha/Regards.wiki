@@ -28,6 +28,8 @@ git clone https://github.com/jfiguinha/Regards/tree/master
 ## **7 - Compilation of all libextern**
 Open a Terminal and Go to libextern folder
 
+Decompress file under libextern/libmng-2.0.3, libextern/jasper-1.900.1 and libextern/MediaInfo_DLL_GNU_FromSource
+
 ### Compile libaom-master
 Enter into libaom-master/libaom folder
 Tape cmake path/to/aom
