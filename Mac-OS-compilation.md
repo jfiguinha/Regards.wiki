@@ -66,8 +66,8 @@ And make
 
 ### Compile libmng-2.0.3
 Enter into libmng-2.0.3 folder
-Tape ./configure
-And make
+Tape ./configure CFLAGS="-I../libjpeg"
+And make CFLAGS="-I../libjpeg -DNEED_BOOLEAN"
 
 ### Compile libwebp-0.6.0
 Enter into libwebp-0.6.0 folder
