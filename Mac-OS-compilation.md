@@ -75,8 +75,11 @@ Tape cmake ../libwebp-0.6.0
 And make
 
 ### Compile MediaInfo_DLL_GNU_FromSource
+Enter MediaInfo_DLL_GNU_FromSource/ZenLib/Project/GNU/Library Folder
+./configure
+make
 Enter MediaInfo_DLL_GNU_FromSource/MediaInfoLib/Project/GNU Folder
-Tape ./configure
+./configure
 And make
 
 ### Compile SDL2-2.0.5
