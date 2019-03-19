@@ -91,8 +91,8 @@ Enter into wxWidgets-master folder
 And make
 
 ### Compile x265_2.5
-Enter into x265_2.5/build/linux folder
-Tape ./multilib.sh
+Enter into x265_2.5/source folder
+Tape cmake ../source
 And make
 
 ## **8 - Open Regards Project**
