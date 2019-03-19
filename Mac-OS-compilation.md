@@ -79,6 +79,7 @@ And make
 
 ### Compile MediaInfo_DLL_GNU_FromSource
 Enter MediaInfo_DLL_GNU_FromSource/ZenLib/Project/GNU/Library Folder Tape ./configure And make
+
 Enter MediaInfo_DLL_GNU_FromSource/MediaInfoLib/Project/GNU/Library Folder Tape ./configure And make
 
 
