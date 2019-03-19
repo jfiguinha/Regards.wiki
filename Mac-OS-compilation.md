@@ -48,8 +48,8 @@ Tape ./configure --enable-libaom
 And make
 
 ### Compile heif-master
-Enter into heif-master folder
-Tape cmake ../heif-master
+Enter into heif-master/srcs folder
+Tape cmake ../srcs
 And make
 
 ### Compile jasper-1.900.1
@@ -78,12 +78,7 @@ Tape cmake ../libwebp-0.6.0
 And make
 
 ### Compile MediaInfo_DLL_GNU_FromSource
-Enter MediaInfo_DLL_GNU_FromSource/ZenLib/Project/GNU/Library Folder
-./configure
-make
-Enter MediaInfo_DLL_GNU_FromSource/MediaInfoLib/Project/GNU Folder
-./configure
-And make
+./SO_Compile
 
 ### Compile SDL2-2.0.5
 Enter into SDL2-2.0.5 folder
@@ -96,8 +91,8 @@ Enter into wxWidgets-master folder
 And make
 
 ### Compile x265_2.5
-Enter into x265_2.5/source folder
-Tape cmake ../source
+Enter into x265_2.5/build/linux folder
+Tape ./multilib.sh
 And make
 
 ## **8 - Open Regards Project**
