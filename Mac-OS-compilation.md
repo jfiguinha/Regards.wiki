@@ -15,7 +15,7 @@ brew install llvm
 brew install pango
 brew install git
 brew install libexif
-brew install fftw --with-openmp --without-fortran
+brew install OpenEXR
 
 ## **5 - Download and Install CodeLite**
 https://codelite.org/
@@ -50,6 +50,11 @@ And make
 ### Compile heif-master
 Enter into heif-master/srcs folder
 Tape cmake ../srcs
+And make
+
+### Compile fftw
+Enter into fftw-3.3.8 folder
+Tape ./configure --enable-float
 And make
 
 ### Compile jasper-1.900.1
