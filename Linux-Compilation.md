@@ -30,7 +30,7 @@ sudo apt-get install libexif-dev
 
 sudo apt install libgtk-3-dev
 
-sudo apt-get install libwebkitgtk-3.0-dev
+sudo apt-get install libwebkit2gtk-4.0
 
 sudo apt-get install freeglut3-dev
 
