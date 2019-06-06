@@ -72,7 +72,7 @@ sudo apt install libwebp-dev
 
 Source Code :
 
-git clone https://github.com/jfiguinha/Regards/tree/master
+git clone https://github.com/jfiguinha/Regards.git
 
 Decompress file under libextern/libmng-2.0.3/libmng-2.0.3.tar.xz and libextern/MediaInfo_DLL_GNU_FromSource
 
