@@ -30,21 +30,9 @@ Open a Terminal and Go to libextern folder
 
 Decompress file under libextern/libmng-2.0.3, libextern/jasper-1.900.1 and libextern/MediaInfo_DLL_GNU_FromSource
 
-### Compile libaom-master
-Create a new folder libaom on libextern folder
-Enter into libaom folder
-Tape cmake ../libaom-master/aom
-And make
-and make install
-
 ### Compile exiv2-0.26 : 
 Enter into exiv2-0.26 folder
 Tape ./configure --enable-video
-And make
-
-### Compile ffmpeg-4.1
-Enter into ffmpeg-4.1 folder
-Tape ./configure --enable-libaom
 And make
 
 ### Compile heif-master
