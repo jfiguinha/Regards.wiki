@@ -128,11 +128,6 @@ Enter into exiv2-0.26 folder
 Tape ./configure --enable-video
 And make
 
-### Compile ffmpeg-4.1
-Enter into ffmpeg-4.1 folder
-Tape ./configure --enable-libaom
-And make
-
 ### Compile heif-master
 Enter into heif-master/srcs folder
 Tape cmake -G "MSYS Makefiles" ../srcs 
