@@ -80,13 +80,6 @@ Decompress file under libextern/libmng-2.0.3/libmng-2.0.3.tar.xz and libextern/M
 
 Go to libextern folder
 
-### Compile libaom-master
-
-Enter into libaom-master/libaom folder
-Tape cmake path/to/aom
-And make
-and make install
-
 ### Compile exiv2-0.26 : 
 Enter into exiv2-0.26 folder
 Tape ./configure --enable-video --enable-webready
@@ -98,9 +91,7 @@ Tape ./configure --enable-float
 And make
 
 ### Compile ffmpeg-4.1
-Enter into ffmpeg-4.1 folder
-Tape ./configure --enable-libaom
-And make
+ffmpeg_build.sh
 
 ### Compile heif-master
 Enter into heif-master folder
