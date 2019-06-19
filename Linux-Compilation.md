@@ -91,7 +91,7 @@ Tape ./configure --enable-float
 And make
 
 ### Compile ffmpeg-4.1
-ffmpeg_build.sh
+Tape ffmpeg_build.sh
 
 ### Compile heif-master
 Enter into heif-master folder
