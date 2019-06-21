@@ -80,52 +80,7 @@ Decompress file under libextern/libmng-2.0.3/libmng-2.0.3.tar.xz and libextern/M
 
 Go to libextern folder
 
-### Compile exiv2-0.26 : 
-Enter into exiv2-0.26 folder
-Tape ./configure --enable-video --enable-webready
-And make
-
-### Compile fftw-3.3.8 : 
-Enter into fftw-3.3.8 folder
-Tape ./configure --enable-float
-And make
-
-### Compile ffmpeg-4.1
-Tape ffmpeg_build.sh
-
-### Compile heif-master
-Enter into heif-master folder
-Enter into srcs folder
-Tape cmake ../srcs
-make CXX_FLAGS="-std=gnu++11"
-
-### Compile jasper-1.900.1
-Enter into jasper-1.900.1 folder
-Tape ./configure
-And make
-
-### Compile libde265-master
-Enter into libde265-master folder
-Tape cmake ../libde265-master
-And make
-
-### Compile libmng-2.0.3
-Enter into libmng-2.0.3 folder
-Tape ./configure
-And make
-
-### **Compile MediaInfo_DLL_GNU_FromSource**
-Enter MediaInfo_DLL_GNU_FromSource Folder
-Tape ./SO_compile.sh
-
-### **Compile wxWidgets-master**
-Enter into wxWidgets-master folder
-./configure --with-libjpeg=builtin --with-libpng=builtin --with-libtiff=builtin --enable-monolithic --enable-unicode --disable-shared --disable-log --disable-debug --with-gtk=3
-And make
-
-### **Compile x265_2.5**
-Enter into x265_2.5/build/linux folder
-Tape ./multilib.sh
+Execute compilation_library_linux.sh
 
 ## **7 - Open Regards Project**
 
