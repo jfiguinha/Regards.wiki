@@ -135,6 +135,6 @@ Change Settings for compiler
 
 Include path : C:\Program Files (x86)\AMD APP SDK\3.0_mingw\include;/mingw64/include/libxml2;/mingw64/include/OpenEXR
 
-Lib path : C:\Program Files (x86)\AMD APP SDK\3.0_mingw\lib\x86_64;C:\msys64\usr\lib
+Lib path : C:\Program Files (x86)\AMD APP SDK\3.0_mingw\lib\x86_64;/mingw64/usr/lib
 
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
