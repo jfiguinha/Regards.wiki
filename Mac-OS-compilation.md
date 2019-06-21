@@ -38,7 +38,7 @@ Add -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platfo
 for c and c++ compiler tools at the end of the line
 In Advanced Panel :
 include path:
-/usr/local/opt/cairo/include;/usr/local/opt/openexr/include/OpenEXR;/usr/local/opt/ilmbase/include/openexr;/usr/local/opt/libxml2/include/libxml2;/usr/local/opt/curl/include/curl;/usr/local/opt/libexif/include
+/usr/local/opt/cairo/include;/usr/local/opt/openexr/include/OpenEXR;/usr/local/opt/ilmbase/include/openexr;/usr/local/opt/curl/include/curl;/usr/local/opt/libexif/include
 
 lib path :
 /usr/local/opt/llvm/lib;/usr/local/opt/openexr/lib;/usr/local/opt/ilmbase/lib;/usr/local/opt/glib/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library;/usr/lib/system
