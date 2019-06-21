@@ -85,50 +85,40 @@ Copy libextern\x265_2.5\build\vc15-x86_64\Release\libx265.dll into x64\Debug and
 ## **Compilation with GCC and MSYS 2**
 
 ## **1 - Install MSYS 2**
+
 Download and MSYS :
 http://www.msys2.org/
 
-## **2 - Install Compiler : **
-Open MSYS2 Shell and Execute :
-pacman -Syuu
+## **2 - Install GIT**
 
-## **3 Close the MSYS2 shell once you're asked to And Reopen MSYS2**
-Execute :
-pacman -Syuu
+Open msys64
+pacman -S git 
+
+## **3 Clone Source**
+
+git clone https://github.com/jfiguinha/Regards.git
 
 ## **4 - Install Base Developpement Tools :**
-pacman -S --needed base-devel mingw-w64-x86_64-toolchain mingw-w64-x86_64-cmake
-pacman -S yasm
-pacman -S nasm
-pacman -S pango-1.0
-pacman -S fftw
-pacman -S openEXR
-pacman -S git
-pacman -S autotools
 
-## **5 - Install OpenGL Extension and Lib**
-pacman -S freeglut
+go to the source code folder
+execute compilation_windows.sh
 
-## **6 - Download and Install CodeLite**
-https://codelite.org/
-
-
-
-
-## **7 - Download OpenCL SDK from Amd :**
-APP SDK :
-https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
-Install it and remove all OpenGL lib and include
-
-## **8 - Download Regards source code from git :**
-https://github.com/jfiguinha/Regards/tree/master
-
-## **9 - Compilation of all libextern**
+## **5 - Compilation of all libextern**
 Go to libextern folder
 
 Execute compilation_library_window.sh
 
-## **10 - Compilation of Regards**
+## **6 - Download and Install CodeLite**
+
+https://codelite.org/
+
+## **7 - Download OpenCL SDK from Amd :**
+
+APP SDK :
+https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
+Install it and remove all OpenGL lib and include
+
+## **8 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 
 Change Settings for compiler 
