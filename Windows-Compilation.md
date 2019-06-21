@@ -122,64 +122,7 @@ https://github.com/jfiguinha/Regards/tree/master
 
 ## **9 - Compilation of all libextern**
 Go to libextern folder
-
-### Compile exiv2-0.26 : 
-Enter into exiv2-0.26 folder
-Tape ./configure --enable-video
-And make
-
-### Compile heif-master
-Enter into heif-master/srcs folder
-Tape cmake -G "MSYS Makefiles" ../srcs 
-And make
-
-### Compile jasper-1.900.1
-Enter into jasper-1.900.1 folder
-Tape ./configure
-And make
-
-### Compile libde265-master
-Enter into libde265-master folder
-Tape cmake -G "MSYS Makefiles" ../libde265-master
-And make
-
-### Compile libjpeg-turbo-1.5.1
-Enter into libjpeg-turbo-1.5.1 folder
-Tape ./configure
-And make
-
-### Compile libmng-2.0.3
-Enter into libmng-2.0.3 folder
-Tape ./configure CFLAGS="-I../libjpeg"
-And make CFLAGS="-I../libjpeg -DNEED_BOOLEAN"
-
-### Compile libwebp-0.6.0
-Enter into libwebp-0.6.0 folder
-Tape cmake -G "MSYS Makefiles" ../libwebp-0.6.0
-And make
-
-### Compile MediaInfo_DLL_GNU_FromSource
-Enter MediaInfo_DLL_GNU_FromSource/MediaInfoLib/Project/GNU Folder
-Tape ./configure
-And make
-
-### Compile SDL2-2.0.5
-Enter into SDL2-2.0.5 folder
-Tape ./configure
-And make
-
-### Compile wxWidgets-master
-Enter into wxWidgets-master folder
-./configure --with-libjpeg=builtin --with-libpng=builtin --with-libtiff=builtin --enable-monolithic --enable-unicode --disable-shared --disable-log --disable-debug
-And make
-
-### Compile x265_2.5
-Enter into x265_2.5/build/msys folder
-Tape ./multilib.sh
-
-### Compile libexif
-Enter into libexif
-Tape ./configure
+Execute compilation_library_window.sh
 
 ## **10 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
