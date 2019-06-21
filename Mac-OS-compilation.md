@@ -12,16 +12,21 @@ git clone https://github.com/jfiguinha/Regards.git
 
 ## **5 - Install and Update package**
 Open a Terminal :
+
 Go to the install source folder
+
 Execute ./compilation_macos.sh
 
 ## **6 - Compilation of all libextern**
 Go to libextern folder
+
 Execute ./compilation_library_macos.sh
 
 ## **7 - Download and Install CodeLite**
 https://codelite.org/
+
 Open CodeLite
+
 Start Wizard to find C++ compiler
 
 ## **8 - Open Regards Project**
