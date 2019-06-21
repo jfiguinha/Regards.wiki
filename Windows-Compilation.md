@@ -112,6 +112,9 @@ pacman -S freeglut
 ## **6 - Download and Install CodeLite**
 https://codelite.org/
 
+
+
+
 ## **7 - Download OpenCL SDK from Amd :**
 APP SDK :
 https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
@@ -122,8 +125,16 @@ https://github.com/jfiguinha/Regards/tree/master
 
 ## **9 - Compilation of all libextern**
 Go to libextern folder
+
 Execute compilation_library_window.sh
 
 ## **10 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
+
+Change Settings for compiler 
+
+Include path : C:\Program Files (x86)\AMD APP SDK\3.0_mingw\include;/mingw64/include/libxml2;/mingw64/include/OpenEXR
+
+Lib path : C:\Program Files (x86)\AMD APP SDK\3.0_mingw\lib\x86_64;C:\msys64\usr\lib
+
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
