@@ -4,61 +4,13 @@
 ## **1 - Open a terminal**
 Run this command to be up to date
 
-sudo apt-get update
+Clone Project :
 
-sudo apt-get upgrade
+git clone https://github.com/jfiguinha/Regards.git
 
 ## **2 - Install Compiler and library tools :**
 
-sudo apt-get install gcc
-
-sudo apt-get install g++
-
-sudo apt-get install build-essential
-
-sudo apt-get install cmake
-
-sudo apt-get install binutils-gold
-
-sudo apt-get install yasm
-
-sudo apt-get install nasm
-
-sudo apt install autoconf
-
-sudo apt-get install libexif-dev
-
-sudo apt install libgtk-3-dev
-
-sudo apt-get install libwebkit2gtk-4.0
-
-sudo apt-get install freeglut3-dev
-
-sudo apt-get install mesa-common-dev
-
-sudo apt install mesa-opencl-icd
-
-sudo apt-get install git
-
-sudo apt-get install libturbojpeg-dev
-
-sudo apt-get install libsdl2-dev
-
-sudo apt-get install libglew-dev
-
-sudo apt-get install libopenexr-dev
-
-sudo apt-get install libcurl4-openssl-dev
-
-sudo apt-get install libssh-dev
-
-sudo apt-get install libexpat-dev
-
-sudo apt-get install liblzma-dev
-
-sudo apt-get install libva-dev
-
-sudo apt install libwebp-dev
+Go to project and execute ./compilation_linux.sh
 
 ## **3 - Download and Install CodeLite**
 
@@ -68,21 +20,7 @@ sudo apt install libwebp-dev
 
 [AMD APP SDK](https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/)
 
-## **5 - Download Regards from github :**
-
-Source Code :
-
-git clone https://github.com/jfiguinha/Regards.git
-
-Decompress file under libextern/libmng-2.0.3/libmng-2.0.3.tar.xz and libextern/MediaInfo_DLL_GNU_FromSource
-
-## **6 - Compilation of all libextern**
-
-Go to libextern folder
-
-Execute compilation_library_linux.sh
-
-## **7 - Open Regards Project**
+## **5 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
@@ -96,7 +34,7 @@ Lib Path :
 
 /opt/AMDAPPSDK-3.0/lib/x86_64/sdk
 
-## **8 - Compilation of Regards**
+## **6 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_linux Project
