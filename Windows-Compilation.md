@@ -120,3 +120,11 @@ Change Settings for compiler
 Include path : /mingw64/include/OpenEXR
 
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
+
+## **8 - Get OpenCL Driver**
+
+AMD SDK APP for OpenCL Driver if you need it 
+
+For Windows :
+
+https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
