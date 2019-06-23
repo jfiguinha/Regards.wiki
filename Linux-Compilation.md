@@ -24,10 +24,6 @@ For Linux :
 
 https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
 
-For Windows :
-
-https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
-
 ## **5 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
