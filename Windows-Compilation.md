@@ -112,13 +112,7 @@ Execute compilation_library_window.sh
 
 https://codelite.org/
 
-## **7 - Download OpenCL SDK from Amd :**
-
-APP SDK :
-https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
-Install it and remove all OpenGL lib and include
-
-## **8 - Compilation of Regards**
+## **7 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 
 Change Settings for compiler 
