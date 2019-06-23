@@ -16,7 +16,19 @@ Go to project and execute ./compilation_linux.sh
 
 [codelite](https://codelite.org/)
 
-## **4 - Open Regards Project**
+## **4 - Get OpenCL Driver**
+
+AMD SDK APP for OpenCL Driver if you need it 
+
+For Linux :
+
+https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
+
+For Windows :
+
+https://www.softpedia.com/get/Programming/SDK-DDK/ATI-Stream-SDK.shtml
+
+## **5 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
