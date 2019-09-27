@@ -18,6 +18,17 @@ Enter into libextern/jasper and copy jasper.vcxproj and jasper.vcxproj.filters i
 
 Enter into Otherlib/libbpg and rename config_win32.h to config.h
 
+Compilation poppler
+
+Enter into libextern/poppler_windows-master
+
+create new folder build
+
+Enter into this folder
+
+cmake -G "Visual Studio 15 2017" -A x64 ../
+
+
 Compilation WxWidget
 
 Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
