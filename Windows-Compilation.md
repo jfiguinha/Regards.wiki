@@ -8,7 +8,7 @@ Install Tortoise GIT
 
 Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
-Install cmake https://cmake.org/download/
+Install msys2
 
 Clone project
 
@@ -39,6 +39,12 @@ vcpkg install ffmpeg:x64-windows --recurse
 Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
 
 Compilation poppler
+
+Open msys2
+
+Update pacman -Syu
+
+install cmake pacman -S mingw64/mingw-w64-x86_64-cmake
 
 Enter into libextern/poppler_windows-master
 
