@@ -8,6 +8,8 @@ Install Tortoise GIT
 
 Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
+Install cmake https://cmake.org/download/
+
 Clone project
 
 install vcpkg into libextern folder
