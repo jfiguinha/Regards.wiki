@@ -4,17 +4,19 @@
 
 ## Compilation with Visual Studio 2017 Community
 
+### Installation ###
+
 Install Tortoise GIT
 
 Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
 Install msys2
 
-Clone project
+Clone project with git
+
+### Package Installation with vcpkg ###
 
 install vcpkg into libextern folder
-
-Readme file : https://github.com/Microsoft/vcpkg/blob/master/README.md
 
 git clone https://github.com/Microsoft/vcpkg.git
 
@@ -38,6 +40,8 @@ vcpkg install ffmpeg:x64-windows --recurse
 
 Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
 
+### Poppler Installation ###
+
 Compilation poppler
 
 Open msys2
@@ -54,6 +58,14 @@ Enter into this folder
 
 cmake -G "Visual Studio 15 2017" -A x64 ../
 
+Change into all project
+SDK = > 7.1
+Compiler => Visual Studio 2015 Windows XP Compatible
+
+Compile project in Debug and Release in x64
+
+### wxWidget Installation ###
+
 Compilation WxWidget
 
 copy \libextern\wxWidgets-master\src\tiff\libtiff\tiffconf.vc.h to tiffconf.h
@@ -61,6 +73,8 @@ copy \libextern\wxWidgets-master\src\tiff\libtiff\tiffconf.vc.h to tiffconf.h
 Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
 
 Compile project in Debug and Release in x64
+
+### Heif Installation ###
 
 Compilation Heif-Master
 
@@ -74,6 +88,8 @@ Compiler => Visual Studio 2015 Windows XP Compatible
 
 Compile project in Debug and Release in x64
 
+### LibMediaInfo Installation ###
+
 Compilation LibMediaInfo
 
 Into External Librarie, MediaInfo
@@ -81,6 +97,8 @@ Into External Librarie, MediaInfo
 Change compiler and SDK For MediaInfoLib and Zenlib 
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
+
+### x265 Installation ###
 
 Compilation x265
 
@@ -95,7 +113,7 @@ Change project settings :
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
 
-Compilation RegardsViewer
+### RegardsViewer Installation ###
 
 Open RegardsViewer.sln
 
