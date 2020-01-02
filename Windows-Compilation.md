@@ -34,11 +34,7 @@ vcpkg install libexif:x64-windows --recurse
 
 vcpkg install ffmpeg:x64-windows --recurse
 
-Decompress file  libextern/jasper and libextern/MediaInfo_DLL_GNU_FromSource Folder
-
-Enter into libextern/jasper and copy jasper.vcxproj and jasper.vcxproj.filters into src/libjasper
-
-Enter into Otherlib/libbpg and rename config_win32.h to config.h
+Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
 
 Compilation poppler
 
@@ -50,8 +46,9 @@ Enter into this folder
 
 cmake -G "Visual Studio 15 2017" -A x64 ../
 
-
 Compilation WxWidget
+
+copy \libextern\wxWidgets-master\src\tiff\libtiff\tiffconf.vc.h to tiffconf.h
 
 Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
 
