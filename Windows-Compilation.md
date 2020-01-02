@@ -12,6 +12,8 @@ Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
 Install msys2
 
+Install cmake for windows
+
 Clone project with git
 
 ### Package Installation with vcpkg ###
