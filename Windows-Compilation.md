@@ -96,24 +96,9 @@ Open RegardsViewer.sln
 
 Into MediaInfoLib/References Add zlib Project
 
-Delete zlibstat References
+Add include folder $(SolutionDir)\libExtern\zlib
 
 Compile Project in Debug and Release Mode
-
-Copy Regards\Resources into x64\Debug
-Copy Regards\Resources into x64\Release
-
-Copy all dll libextern\ffmpeg-4.1\bin into x64\Debug and x64\Release
-
-Copy libextern\fftw-3.3.8\lib\ into x64\Debug and x64\Release
-
-Copy libextern\heif_master\lib\heif_shared.dll into x64\Debug and x64\Release
-
-Copy libextern\libjpeg-turbo-1.5.1\bin\x64\turbojpeg.dll into x64\Debug and x64\Release
-
-Copy From AMD APP SDK glut64.dll into into x64\Debug and x64\Release
-
-Copy libextern\x265_2.5\build\vc15-x86_64\Release\libx265.dll into x64\Debug and x64\Release
 
 ## **Compilation with GCC and MSYS 2**
 
