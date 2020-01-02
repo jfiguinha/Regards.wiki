@@ -8,11 +8,33 @@ Install Tortoise GIT
 
 Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
 
-Clone GIT into a new folder
+Clone project
 
-Decompress file in libextern/libmng-2.0.3, libextern/jasper and libextern/MediaInfo_DLL_GNU_FromSource Folder
+install vcpkg into libextern folder
 
-Enter into libextern/libmng-2.0.3 and rename config_win32.h to config.h
+Readme file : https://github.com/Microsoft/vcpkg/blob/master/README.md
+
+git clone https://github.com/Microsoft/vcpkg.git
+
+cd vcpkg
+
+.\bootstrap-vcpkg.bat
+
+vcpkg install tesseract:x64-windows --recurse
+
+vcpkg install freeimage:x64-windows --recurse
+
+vcpkg install fftw3:x64-windows --recurse
+
+vcpkg install cairo:x64-windows --recurse
+
+vcpkg install libxml2:x64-windows --recurse
+
+vcpkg install libexif:x64-windows --recurse
+
+vcpkg install ffmpeg:x64-windows --recurse
+
+Decompress file  libextern/jasper and libextern/MediaInfo_DLL_GNU_FromSource Folder
 
 Enter into libextern/jasper and copy jasper.vcxproj and jasper.vcxproj.filters into src/libjasper
 
