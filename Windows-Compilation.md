@@ -60,12 +60,6 @@ Enter into this folder
 
 cmake -G "Visual Studio 15 2017" -A x64 ../
 
-Change into all project
-SDK = > 7.1
-Compiler => Visual Studio 2015 Windows XP Compatible
-
-Compile project in Debug and Release in x64
-
 ### wxWidget Installation ###
 
 Compilation WxWidget
