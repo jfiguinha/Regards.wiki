@@ -42,6 +42,8 @@ vcpkg install tesseract:x64-windows --recurse
 
 Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
 
+copy file under C:\developpement\git\Regards\libextern\tesseract_windows into \libextern\vcpkg\installed\x64-windows\include\tesseract
+
 ### Poppler Installation ###
 
 Compilation poppler
