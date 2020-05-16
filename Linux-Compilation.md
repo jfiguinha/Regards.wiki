@@ -11,7 +11,7 @@ git clone https://github.com/jfiguinha/Regards.git
 
 Go to project and execute ./compilation_linux_arch.sh
 
-## **3 - Download and compile CodeLite for Arch **
+## 3 - Download and compile CodeLite for Arch
 
 [codelite](https://tutorialforlinux.com/2019/09/30/how-to-install-codelite-on-arch-gnu-linux/)
 
