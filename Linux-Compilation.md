@@ -29,9 +29,15 @@ On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
 Change option for this compiler under advanced Panel
 
+Go to Settings / Build Settings
+
+Choose MinGW 64bit and choose "advanced" tab
+
 Include Path : 
 
-/usr/include/OpenEXR;/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/harfbuzz;$HOME/ffmpeg_build/include
+/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/harfbuzz;$HOME/ffmpeg_build/include
+
+Replace $HOME by the path of your profile.
 
 ## **6 - Compilation of Regards**
 
@@ -69,9 +75,15 @@ On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
 Change option for this compiler under advanced Panel
 
+Go to Settings / Build Settings
+
+Choose MinGW 64bit and choose "advanced" tab
+
 Include Path : 
 
-/usr/include/OpenEXR;/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/harfbuzz;$HOME/ffmpeg_build/include
+/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/harfbuzz;$HOME/ffmpeg_build/include
+
+Replace $HOME by the path of your profile.
 
 ## **6 - Compilation of Regards**
 
