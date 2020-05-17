@@ -11,6 +11,10 @@ git clone https://github.com/jfiguinha/Regards.git
 
 Go to project and execute ./compilation_linux_arch.sh
 
+The program will be compiled under RegardsViewer_linux\Release folder
+
+If you want debug it you can proceed with the installation of Codelite
+
 ## 3 - Download and compile CodeLite for Arch
 
 [codelite](https://tutorialforlinux.com/2019/09/30/how-to-install-codelite-on-arch-gnu-linux/)
@@ -57,6 +61,10 @@ git clone https://github.com/jfiguinha/Regards.git
 ## **2 - Install Compiler and library tools :**
 
 Go to project and execute ./compilation_linux.sh
+
+The program will be compiled under RegardsViewer_linux\Release folder
+
+If you want debug it you can proceed with the installation of Codelite
 
 ## **3 - Download and Install CodeLite**
 
