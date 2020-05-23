@@ -34,7 +34,7 @@ Start Wizard to find C++ compiler
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set llvm as default compiler for MinGW 64 bit Compilers
 Change option for this compiler under Tools Panel
-Add -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/
+Add -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/
 for c and c++ compiler tools at the end of the line
 In Advanced Panel :
 
