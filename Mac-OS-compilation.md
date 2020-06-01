@@ -39,10 +39,10 @@ for c and c++ compiler tools at the end of the line
 In Advanced Panel :
 
 include path:
-$HOME/ffmpeg_build/include;/usr/local/opt/cairo/include;/usr/local/opt/openexr/include;/usr/local/opt/ilmbase/include/OpenEXR;/usr/local/opt/curl/include/curl;/usr/local/opt/libexif/include;/usr/local/opt/tbb/include;/usr/local/opt/libjpeg-turbo/include;/usr/local/opt/webp/include;/usr/local/opt/leptonica/include
+$$HOME/ffmpeg_build/include;/usr/local/opt/jpeg/include;/usr/local/opt/cairo/include;/usr/local/opt/openexr/include;/usr/local/opt/libexif/include;/usr/local/opt/sane-backends/include;/usr/local/opt/ilmbase/include/OpenEXR;/usr/local/opt/libjpeg-turbo/include;/usr/local/opt/webp/include;/usr/local/opt/fftw/include;/usr/local/opt/leptonica/include;/usr/local/opt/tbb/include;/usr/local/opt/libtiff/include;/usr/local/opt/freeimage/include
 
 lib path :
-/usr/local/opt/cairo/lib;/usr/local/opt/openexr/lib;/usr/local/opt/ilmbase/lib;/usr/local/opt/libexif/lib;/usr/local/opt/tbb/lib;/usr/local/opt/libjpeg-turbo/lib;/usr/local/opt/webp/lib;/usr/local/opt/glib/lib;/usr/local/opt/llvm@7/lib;/usr/local/opt/leptonica/lib;/usr/local/opt/fontconfig/lib;$HOME/ffmpeg_build/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library;/usr/lib/system
+/usr/local/opt/llvm@7/lib;/usr/local/opt/openexr/lib;/usr/local/opt/ilmbase/lib;/usr/local/opt/glib/lib;/usr/local/opt/jpeg/lib;/Users/jacques/ffmpeg_build/lib;/usr/local/opt/jpeg-turbo/lib;/usr/local/opt/tbb/lib;/usr/local/opt/cairo/lib;/usr/local/opt/libexif/lib;/usr/local/opt/webp/lib;/usr/local/opt/leptonica/lib;/usr/local/opt/fontconfig/lib;/usr/local/opt/libpng/lib;/usr/local/opt/freeimage/lib;$$HOME/ffmpeg_build/lib
 
 ## **9 - Compilation of Regards**
 
