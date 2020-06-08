@@ -98,6 +98,8 @@ Change compiler and SDK For MediaInfoLib and Zenlib
 SDK = > 7.1
 Compiler => Visual Studio 2015 Windows XP Compatible
 
+Change zlib path into MediaInfoLib ../../../../zLib to ../../../../../zLib
+
 ### x265 Installation ###
 
 Compilation x265
