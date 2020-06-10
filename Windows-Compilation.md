@@ -155,12 +155,18 @@ Execute compilation_library_window.sh
 
 https://codelite.org/
 
+
 ## **7 - Compilation of Regards**
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 
+Under Settings / Environment Variable
+ADD PATH 
+PATH=C:\msys64\usr\bin;"PATH TO GIT CLONE"/Regards/libextern/wxWidgets-master/include;"PATH TO GIT CLONE"/Regards/libextern/wxWidgets-master/lib/wx/include/msw-unicode-static-3.1;$PATH
+
 Change Settings for compiler 
 
-Include path : /mingw64/include/OpenEXR
+Include path : /mingw64/x86_64-w64-mingw32/include/gdiplus;"$PATH_TO HOME FOLDER IN MSYS64"/ffmpeg_build/include
+lib path : "$PATH_TO HOME FOLDER IN MSYS64"/ffmpeg_build/lib
 
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
