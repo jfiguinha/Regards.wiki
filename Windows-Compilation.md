@@ -66,6 +66,8 @@ Change OPENCV_EXTRA_MODULES_PATH select opencv\opencv_contrib-4.3.0\modules fold
 
 Click on Generate at the end
 
+Open the solution into the build directory and compile it
+
 ### Poppler Installation ###
 
 Compilation poppler
