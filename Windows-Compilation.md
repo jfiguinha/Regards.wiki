@@ -46,23 +46,31 @@ Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
 
 copy file under C:\developpement\git\Regards\libextern\tesseract_windows into \libextern\vcpkg\installed\x64-windows\include\tesseract
 
+### Opencv Installation ###
+
+Install cmake from cmake site https://cmake.org/download/
+Open CMake gui
+Decompress under libextern opencv the two zip file
+Choose into cmake the opencv-4.3.0 folder and create a build folder into it.
+Click on configure button
+Choose Visual Studio 2017 and x64
+Change Eigen include folder and src folder
+Change OPENCV_EXTRA_MODULES_PATH select opencv\opencv_contrib-4.3.0\modules folder
+Click on Generate at the end
+
 ### Poppler Installation ###
 
 Compilation poppler
 
-Open msys2
-
-Update pacman -Syu
-
-install cmake pacman -S mingw64/mingw-w64-x86_64-cmake
+Open CMake gui
 
 Enter into libextern/poppler_windows-master
 
 create new folder build
 
-Enter into this folder
+Click on configure button
 
-cmake -G "Visual Studio 15 2017" -A x64 ../
+Choose Visual Studio 2017 and x64
 
 ### wxWidget Installation ###
 
