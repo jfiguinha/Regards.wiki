@@ -49,13 +49,21 @@ copy file under C:\developpement\git\Regards\libextern\tesseract_windows into \l
 ### Opencv Installation ###
 
 Install cmake from cmake site https://cmake.org/download/
+
 Open CMake gui
+
 Decompress under libextern opencv the two zip file
+
 Choose into cmake the opencv-4.3.0 folder and create a build folder into it.
+
 Click on configure button
+
 Choose Visual Studio 2017 and x64
+
 Change Eigen include folder and src folder
+
 Change OPENCV_EXTRA_MODULES_PATH select opencv\opencv_contrib-4.3.0\modules folder
+
 Click on Generate at the end
 
 ### Poppler Installation ###
