@@ -145,10 +145,18 @@ Compile Project in Debug and Release Mode
 
 ## **Compilation with GCC and MSYS 2**
 
-## **1 - Install MSYS 2**
+## **1 - Install MSYS 2 and NSIS **
 
-Download and MSYS :
+Download and install MSYS :
 http://www.msys2.org/
+
+Download and install NSIS :
+https://nsis.sourceforge.io/Main_Page
+
+Download and install NSIS Plugin : 
+ZipDLL : 
+https://nsis.sourceforge.io/ZipDLL_plug-in
+
 
 ## **2 - Install GIT**
 
