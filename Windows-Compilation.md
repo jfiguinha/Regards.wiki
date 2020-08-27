@@ -193,7 +193,7 @@ Change Settings for compiler
 
 Include path : /mingw64/x86_64-w64-mingw32/include/gdiplus;$$HOME/ffmpeg_build/include 
 
-lib path : $$HOME/ffmpeg_build/lib;$$HOME/ffmpeg_build/lib/x64/mingw/lib
+lib path : $$HOME/ffmpeg_build/lib;$$HOME/ffmpeg_build/x64/mingw/lib
 
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
