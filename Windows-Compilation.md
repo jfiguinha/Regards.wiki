@@ -106,21 +106,6 @@ Compiler => Visual Studio 2015 Windows XP Compatible
 
 Change zlib path into MediaInfoLib ../../../../zLib to ../../../../../zLib
 
-### x265 Installation ###
-
-Compilation x265
-
-Open x265.sln
-
-Enter into libextern\x265_2.5\build\vc15-x86_64
-
-Run make-solutions.bat
-
-Change project settings : 
-
-SDK = > 7.1
-Compiler => Visual Studio 2015 Windows XP Compatible
-
 ### RegardsViewer Installation ###
 
 Open RegardsViewer.sln
