@@ -58,8 +58,6 @@ Open the solution into the build directory and compile it
 
 ### Poppler Installation ###
 
-Compilation poppler
-
 Decompress poppler_windows-master.zip under libextern
 
 Open CMake gui
@@ -73,8 +71,6 @@ Click on configure button
 Choose Visual Studio 2017 and x64
 
 ### Qpdf Installation ###
-
-Compilation Qpdf 
 
 Decompress qpdf-master.zip under libextern
 
