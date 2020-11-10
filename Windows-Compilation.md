@@ -150,7 +150,7 @@ https://nsis.sourceforge.io/ZipDLL_plug-in
 Open msys64
 pacman -S git 
 
-## **3 Clone Source**
+## **3 - Clone Source**
 
 git clone https://github.com/jfiguinha/Regards.git
 
