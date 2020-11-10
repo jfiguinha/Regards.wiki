@@ -164,9 +164,13 @@ PATH=C:\msys64\usr\bin;"PATH TO GIT CLONE"/Regards/libextern/wxWidgets-master/in
 
 Change Settings for compiler 
 
-Include path : /mingw64/x86_64-w64-mingw32/include/gdiplus;$$HOME/ffmpeg_build/include 
+Include path : 
 
-lib path : $$HOME/ffmpeg_build/lib;$$HOME/ffmpeg_build/x64/mingw/lib
+/mingw64/x86_64-w64-mingw32/include/gdiplus;/mingw64/include/jxrlib;/mingw64/include/SDL2;/mingw64/include/poppler/cpp;/mingw64/include/poppler/;/mingw64/include/eigen3;/mingw64/include/opencv4;$$HOME/ffmpeg_build/include
+
+lib path : 
+
+$$HOME/ffmpeg_build/lib;$$HOME/ffmpeg_build/x64/mingw/lib
 
 Compile under RegardsViewer_exe RegardsViewer_Windows Project
 
