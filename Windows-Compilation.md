@@ -132,8 +132,7 @@ Compile Project in Debug and Release Mode
 
 ## **Compilation with GCC and MSYS 2**
 
-
-## **1 - Install MSYS 2 and NSIS **
+## **1 - Install MSYS 2 and NSIS**
 
 Download and install MSYS :
 http://www.msys2.org/
