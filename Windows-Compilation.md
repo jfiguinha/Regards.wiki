@@ -60,9 +60,27 @@ Open the solution into the build directory and compile it
 
 Compilation poppler
 
+Decompress poppler_windows-master.zip under libextern
+
 Open CMake gui
 
 Enter into libextern/poppler_windows-master
+
+create new folder build
+
+Click on configure button
+
+Choose Visual Studio 2017 and x64
+
+### Qpdf Installation ###
+
+Compilation Qpdf 
+
+Decompress qpdf-master.zip under libextern
+
+Open CMake gui
+
+Enter into libextern/qpdf-master
 
 create new folder build
 
