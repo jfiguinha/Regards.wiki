@@ -34,10 +34,6 @@ Start Wizard to find C++ compiler
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set Gcc as default compiler for MinGW 64 bit Compilers
 
-Change link path : 
-/usr/local/opt/llvm/bin/clang++ for g++
-/usr/local/opt/llvm/bin/clang for gcc
-
 In Advanced Panel :
 
 include path:
