@@ -34,6 +34,8 @@ Start Wizard to find C++ compiler
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set Gcc as default compiler for MinGW 64 bit Compilers
 
+### For intel mac
+
 In Advanced Panel :
 
 include path:
@@ -41,6 +43,18 @@ $$HOME/ffmpeg_build/include;$$HOME/ffmpeg_build/include/opencv4;/usr/local/inclu
 
 lib path :
 $$HOME/ffmpeg_build/lib;/usr/local/lib;/usr/local/opt/jpeg-turbo/lib
+
+### For Apple Silicon mac
+
+Add "-arch arm64" to clang++ and clang or g++ and gcc command line in tools panel
+
+include path:
+$$HOME/ffmpeg_build/include;/opt/homebrew/include;$$HOME/ffmpeg_build/include/opencv4;/opt/homebrew/include/poppler/cpp;/opt/homebrew/include/SDL2;/opt/homebrew/include/libde265;/opt/homebrew/opt/jpeg-turbo/include
+
+lib path :
+/opt/homebrew/lib;$$HOME/ffmpeg_build/lib;/opt/homebrew/opt/jpeg-turbo/lib
+
+### For all system
 
 In template panel Desactivate "Pass the object link to the linker"
 
