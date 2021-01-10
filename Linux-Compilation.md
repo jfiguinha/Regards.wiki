@@ -37,9 +37,11 @@ Go to Settings / Build Settings
 
 Choose MinGW 64bit and choose "advanced" tab
 
+Add -fopenmp to g++ compiler path
+
 Include Path : 
 
-/usr/include/pango-1.0;/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/lib/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/harfbuzz;$${HOME}/ffmpeg_build/include
+/usr/include/pango-1.0;/usr/include/aom;/usr/include/glib-2.0;/usr/include/poppler/cpp;/usr/lib/x86_64-linux-gnu/glib-2.0/include;/usr/lib/glib-2.0/include;/usr/include/cairo;/usr/include/SDL2;/usr/include/jxrlib;/usr/include/harfbuzz;$${HOME}/ffmpeg_build/include/;$${HOME}/ffmpeg_build/include/poppler;$${HOME}/ffmpeg_build/include/poppler/cpp;$${HOME}/ffmpeg_build/include/opencv4
 
 Lib Path :
 $${HOME}/ffmpeg_build/lib
