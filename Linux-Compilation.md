@@ -7,6 +7,8 @@ Clone Project :
 
 git clone https://github.com/jfiguinha/Regards.git
 
+comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
+
 ## **2 - Install Compiler and library tools :**
 
 Go to project and execute ./compilation_linux_arch.sh
@@ -59,6 +61,8 @@ Run this command to be up to date
 Clone Project :
 
 git clone https://github.com/jfiguinha/Regards.git
+
+comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
 ## **2 - Install Compiler and library tools :**
 
