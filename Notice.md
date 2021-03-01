@@ -2,6 +2,25 @@
 # Effect
 ![effect](https://jfiguinha.pagesperso-orange.fr/notice/effect.png)
 
+Transition : Special Effect between two picture on picture navigation
+Contrast Correction : Enable constrast correction when loading picture
+Use Rotate Auto : Correct Rotation
+Interpolation Filter : Filter use to interpolate picture
+
+# Accelerator
+![Opencl Opencv](https://jfiguinha.pagesperso-orange.fr/notice/openclopencv.png)
+
+Use OpenCL acceleration for face detection
+
+#Process
+![Process](https://jfiguinha.pagesperso-orange.fr/notice/process.png)
+
+Choice the number of thread for each process Thumbnail, Face Detection, Geolocalization
+
+## Video Face Detection 
+
+You can select to seek all video file for searching face.
+
 # Installation File
 
 The config files are located in this folder "My Documents/Regards".
