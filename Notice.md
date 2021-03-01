@@ -12,7 +12,7 @@ Interpolation Filter : Filter use to interpolate picture
 
 Use OpenCL acceleration for face detection
 
-#Process
+# Process
 ![Process](https://jfiguinha.pagesperso-orange.fr/notice/process.png)
 
 Choice the number of thread for each process Thumbnail, Face Detection, Geolocalization
