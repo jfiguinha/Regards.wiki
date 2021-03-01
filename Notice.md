@@ -25,7 +25,10 @@ You can select to seek all video file for searching face.
 ![OpenCL Parameter](https://jfiguinha.pagesperso-orange.fr/notice/openclparam.png)
 
 OpenCL Plateform : Intel, AMD, APPLE or NVIDIA (name of the brand)
+
 OpenCL Device : Name of the card
+
+OpenCL Kernel in memory : Save the opencl kernel in binary code for the select device. May be incompatible with other device
 
 # Installation File
 
