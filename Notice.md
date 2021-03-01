@@ -1,6 +1,6 @@
 # Configuration
 # Effect
-[effect](https://jfiguinha.pagesperso-orange.fr/notice/effect.png)
+![effect](https://jfiguinha.pagesperso-orange.fr/notice/effect.png)
 
 # Installation File
 
