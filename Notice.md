@@ -21,6 +21,12 @@ Choice the number of thread for each process Thumbnail, Face Detection, Geolocal
 
 You can select to seek all video file for searching face.
 
+# OpenCL Parameter
+![OpenCL Parameter](https://jfiguinha.pagesperso-orange.fr/notice/openclparam.png)
+
+OpenCL Plateform : Intel, AMD, APPLE or NVIDIA (name of the brand)
+OpenCL Device : Name of the card
+
 # Installation File
 
 The config files are located in this folder "My Documents/Regards".
