@@ -1,4 +1,7 @@
 # Configuration
+# Effect
+[effect](https://jfiguinha.pagesperso-orange.fr/notice/effect.png)
+
 # Installation File
 
 The config files are located in this folder "My Documents/Regards".
