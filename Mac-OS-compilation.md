@@ -49,10 +49,18 @@ $$HOME/ffmpeg_build/lib;/usr/local/lib;/usr/local/opt/jpeg-turbo/lib
 Add "-arch arm64" to clang++ and clang or g++ and gcc command line in tools panel
 
 include path:
-$$HOME/ffmpeg_build/include;/opt/homebrew/include;$$HOME/ffmpeg_build/include/opencv4;/opt/homebrew/include/poppler/cpp;/opt/homebrew/include/SDL2;/opt/homebrew/include/libde265;/opt/homebrew/opt/jpeg-turbo/include
+/opt/homebrew/include
+/opt/homebrew/include/poppler/cpp
+/opt/homebrew/include/SDL2
+/opt/homebrew/include/openjpeg-2.4
+/opt/homebrew/include/libde265
+/opt/homebrew/include/opencv4
+/opt/homebrew/include/OpenEXR
+/opt/homebrew/opt/jpeg-turbo/include
 
 lib path :
-/opt/homebrew/lib;$$HOME/ffmpeg_build/lib;/opt/homebrew/opt/jpeg-turbo/lib
+/opt/homebrew/lib
+/opt/homebrew/opt/jpeg-turbo/lib
 
 ### For all system
 
