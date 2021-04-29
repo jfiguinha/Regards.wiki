@@ -94,6 +94,17 @@ Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
 
 Compile project in Debug and Release in x64
 
+#Crash with clang 
+
+Change :
+
+ #define wxSETUPH_PATH 
+        wxCONCAT6(../../../lib/, wxLIB_SUBDIR, /, wxTOOLKIT_PREFIX, wxSUFFIX, /wx/setup.h)
+
+By :
+
+ #define wxSETUPH_PATH ../../../lib/vc_x64_lib/mswu/wx/setup.h
+
 ### Heif Installation ###
 
 Compilation Heif-Master
