@@ -8,9 +8,11 @@
 
 Install Visual Studio 2019 Community
 
+https://visualstudio.microsoft.com/downloads/
+
 Install Intel OneAPI
 
-Clone project with git
+https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html
 
 ### Package Installation with vcpkg ###
 
