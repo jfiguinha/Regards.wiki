@@ -87,18 +87,6 @@ Compiler => Visual Studio 2015 Windows XP Compatible
 
 Compile project in Debug and Release in x64
 
-### LibMediaInfo Installation ###
-
-Compilation LibMediaInfo
-
-Into External Librarie, MediaInfo
-
-Change compiler and SDK For MediaInfoLib and Zenlib 
-SDK = > 7.1
-Compiler => Visual Studio 2015 Windows XP Compatible
-
-Change zlib path into MediaInfoLib ../../../../zLib to ../../../../../zLib
-
 ### RegardsViewer Installation ###
 
 Open RegardsViewer.sln
