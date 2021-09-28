@@ -2,17 +2,13 @@
 
 ## Compilation under Windows : 
 
-## Compilation with Visual Studio 2017 Community
+## Compilation with Visual Studio 2019 Community and Intel One API
 
 ### Installation ###
 
-Install Tortoise GIT
+Install Visual Studio 2019 Community
 
-Install Visual Studio 2017 Community with Visual Studio 2015 Update 3 compiler
-
-Install msys2
-
-Install cmake for windows
+Install Intel OneAPI
 
 Clone project with git
 
@@ -30,8 +26,6 @@ cd ..
 
 Run vcpkg.bat
 
-Decompress file libextern/MediaInfo_DLL_GNU_FromSource.tar.gz
-
 copy file under C:\developpement\git\Regards\libextern\tesseract_windows into \libextern\vcpkg\installed\x64-windows\include\tesseract
 
 ### Opencv Installation ###
@@ -46,7 +40,7 @@ Choose into cmake the opencv-4.3.0 folder and create a build folder into it.
 
 Click on configure button
 
-Choose Visual Studio 2017 and x64
+Choose Visual Studio 2019 and x64
 
 Change Eigen include folder and src folder
 
@@ -56,41 +50,13 @@ Click on Generate at the end
 
 Open the solution into the build directory and compile it
 
-### Poppler Installation ###
-
-Decompress poppler_windows-master.zip under libextern
-
-Open CMake gui
-
-Enter into libextern/poppler_windows-master
-
-create new folder build
-
-Click on configure button
-
-Choose Visual Studio 2017 and x64
-
-### Qpdf Installation ###
-
-Decompress qpdf-master.zip under libextern
-
-Open CMake gui
-
-Enter into libextern/qpdf-master
-
-create new folder build
-
-Click on configure button
-
-Choose Visual Studio 2017 and x64
-
 ### wxWidget Installation ###
 
 Compilation WxWidget
 
 copy \libextern\wxWidgets-master\src\tiff\libtiff\tiffconf.vc.h to tiffconf.h
 
-Enter into libextern\wxWidget-master\build\msw\wx_vc15.sln
+Enter into libextern\wxWidget-master\build\msw\wx_vc16.sln
 
 Compile project in Debug and Release in x64
 
