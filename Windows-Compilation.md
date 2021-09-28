@@ -38,7 +38,7 @@ Open CMake gui
 
 Decompress under libextern opencv the two zip file
 
-Choose into cmake the opencv-4.3.0 folder and create a build folder into it.
+Choose into cmake the opencv-4.5.1 folder and create a build folder into it.
 
 Click on configure button
 
