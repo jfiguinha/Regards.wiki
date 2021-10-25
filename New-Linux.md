@@ -1,7 +1,16 @@
 Include Path :+1: 
 
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Half<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Iex<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmImf<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmThread<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Imath<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/tiff<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/openexr<br>
 $${HOME}/developpement/git/Regards/libextern/wxWidgets-master/src/tiff/libtiff<br>
 $${HOME}/ffmpeg_build/include/opencv4<br>
 $${HOME}/ffmpeg_build/include/openjpeg-2.4<br>
