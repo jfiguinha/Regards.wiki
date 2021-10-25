@@ -18,7 +18,7 @@ $${HOME}/ffmpeg_build/include<br>
 
 Lib Path : 
 
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/lib
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib
-$${HOME}/ffmpeg_build/lib
-/usr/lib/x86_64-linux-gnu
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/lib<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
+$${HOME}/ffmpeg_build/lib<br>
+/usr/lib/x86_64-linux-gnu<br>
