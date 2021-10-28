@@ -61,8 +61,9 @@ For Linux :
 
 https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
 
+# Compilation Wiki 
 
-## **5 - Open Regards Project**
+## **1 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for MinGW 64 bit Compilers
@@ -104,15 +105,13 @@ $${HOME}/ffmpeg_build/include<br>
 /usr/include<br>
 /usr/include/harfbuzz<br>
 
-
-
 Lib Path :
 $${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/lib<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
 $${HOME}/ffmpeg_build/lib<br>
 /usr/lib/x86_64-linux-gn<br>
 
-## **6 - Compilation of Regards**
+## **2 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_linux Project
