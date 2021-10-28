@@ -19,7 +19,7 @@ If you want debug it you can proceed with the installation of Codelite
 
 ## 3 - Download and compile CodeLite for Arch
 
-[codelite](https://tutorialforlinux.com/2019/09/30/how-to-install-codelite-on-arch-gnu-linux/)
+[codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
 
 ## **4 - Get OpenCL Driver**
 
