@@ -18,7 +18,10 @@ $${HOME}/ffmpeg_build/include/poppler/cpp<br>
 $${HOME}/ffmpeg_build/include/poppler<br>
 $${HOME}/ffmpeg_build/include<br>
 /usr/include/pango-1.0<br>
+/usr/include/poppler/cpp<br>
+/usr/include/poppler<br>
 /usr/include/glib-2.0<br>
+/usr/lib/glib-2.0/include<br>
 /usr/lib/x86_64-linux-gnu/glib-2.0/include<br>
 /usr/include/cairo<br>
 /usr/include/SDL2<br>
