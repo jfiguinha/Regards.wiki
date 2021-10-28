@@ -43,38 +43,41 @@ Add -fopenmp to g++ compiler path
 
 Include Path : 
 
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Half
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Iex
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmImf
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmThread
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Imath
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/tiff
-$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/openexr
-$${HOME}/developpement/git/Regards/libextern/wxWidgets-master/src/tiff/libtiff
-$${HOME}/ffmpeg_build/include/opencv4
-$${HOME}/ffmpeg_build/include/openjpeg-2.4
-$${HOME}/ffmpeg_build/include/poppler/cpp
-$${HOME}/ffmpeg_build/include/poppler
-$${HOME}/ffmpeg_build/include
-/usr/include/pango-1.0
-/usr/include/poppler/cpp
-/usr/include/poppler
-/usr/include/glib-2.0
-/usr/lib/glib-2.0/include
-/usr/lib/x86_64-linux-gnu/glib-2.0/include
-/usr/include/cairo
-/usr/include/SDL2
-/usr/include
-/usr/include/harfbuzz
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Half<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Iex<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmImf<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/IlmThread<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/3rdparty/openexr/Imath<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/tiff<br>
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/openexr<br>
+$${HOME}/developpement/git/Regards/libextern/wxWidgets-master/src/tiff/libtiff<br>
+$${HOME}/ffmpeg_build/include/opencv4<br>
+$${HOME}/ffmpeg_build/include/openjpeg-2.4<br>
+$${HOME}/ffmpeg_build/include/poppler/cpp<br>
+$${HOME}/ffmpeg_build/include/poppler<br>
+$${HOME}/ffmpeg_build/include<br>
+/usr/include/pango-1.0<br>
+/usr/include/poppler/cpp<br>
+/usr/include/poppler<br>
+/usr/include/glib-2.0<br>
+/usr/lib/glib-2.0/include<br>
+/usr/lib/x86_64-linux-gnu/glib-2.0/include<br>
+/usr/include/cairo<br>
+/usr/include/SDL2<br>
+/usr/include<br>
+/usr/include/harfbuzz<br>
 
 
 
 Lib Path :
-$${HOME}/ffmpeg_build/lib
+$${HOME}/developpement/git/Regards/libextern/opencv/opencv-4.5.1/build/3rdparty/lib<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
+$${HOME}/ffmpeg_build/lib<br>
+/usr/lib/x86_64-linux-gn<br>
 
 ## **6 - Compilation of Regards**
 
