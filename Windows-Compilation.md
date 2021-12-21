@@ -24,7 +24,7 @@ cd vcpkg
 
 .\bootstrap-vcpkg.bat
 
-cd ..
+Copy file vcpkg.bat into vcpkg folder
 
 Run vcpkg.bat
 
