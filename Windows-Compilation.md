@@ -2,11 +2,11 @@
 
 ## Compilation under Windows : 
 
-## Compilation with Visual Studio 2019 Community and Intel One API
+## Compilation with Visual Studio 2022 Community and Intel One API
 
 ### Installation ###
 
-Install Visual Studio 2019 Community
+Install Visual Studio 2022 Community
 
 https://visualstudio.microsoft.com/downloads/
 
