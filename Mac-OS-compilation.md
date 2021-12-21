@@ -39,10 +39,10 @@ Set Gcc as default compiler for MinGW 64 bit Compilers
 In Advanced Panel :
 
 include path:
-$$HOME/ffmpeg_build/include;$$HOME/ffmpeg_build/include/opencv4;/usr/local/include;/usr/local/include/sdl2;/usr/local/include/poppler/cpp;/usr/local/opt/jpeg-turbo/include;/usr/local/include/libde265
+/usr/local/include;/usr/local/include/sdl2;/usr/local/include/poppler/cpp;/usr/local/opt/jpeg-turbo/include;/usr/local/include/libde265
 
 lib path :
-$$HOME/ffmpeg_build/lib;/usr/local/lib;/usr/local/opt/jpeg-turbo/lib
+/usr/local/lib;/usr/local/opt/jpeg-turbo/lib
 
 ### For Apple Silicon mac
 
