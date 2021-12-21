@@ -40,7 +40,7 @@ Decompress ffmpeg-master.zip under libextern folder
 
 Compilation Heif-Master
 
-Enter into libextern\heif-master\build and Run cmake_MSVS2017_Win64.bat
+Enter into libextern\heif-master\build and Run cmake_MSVS2022_Win64.bat
 
 Open heif.sln
 
