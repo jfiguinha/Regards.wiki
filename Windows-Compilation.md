@@ -28,7 +28,9 @@ cd ..
 
 Run vcpkg.bat
 
-copy file under C:\developpement\git\Regards\libextern\tesseract_windows into \libextern\vcpkg\installed\x64-windows\include\tesseract
+### ffmpeg Installation ###
+
+Decompress ffmpeg-master.zip under libextern folder
 
 ### Heif Installation ###
 
