@@ -10,6 +10,10 @@ Install Visual Studio 2022 Community
 
 https://visualstudio.microsoft.com/downloads/
 
+CMake for windows : 
+
+https://cmake.org/download/
+
 Install Intel OneAPI
 
 https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html
