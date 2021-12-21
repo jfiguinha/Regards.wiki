@@ -38,29 +38,29 @@ Set Gcc as default compiler for MinGW 64 bit Compilers
 
 In Advanced Panel :
 
-include path:
+include path:<br>
 /usr/local/include;/usr/local/include/sdl2;/usr/local/include/poppler/cpp;/usr/local/opt/jpeg-turbo/include;/usr/local/include/libde265
 
-lib path :
+lib path :<br>
 /usr/local/lib;/usr/local/opt/jpeg-turbo/lib
 
 ### For Apple Silicon mac
 
 Add "-arch arm64" to clang++ and clang or g++ and gcc command line in tools panel
 
-include path:
-/opt/homebrew/include
-/opt/homebrew/include/poppler/cpp
-/opt/homebrew/include/SDL2
-/opt/homebrew/include/openjpeg-2.4
-/opt/homebrew/include/libde265
-/opt/homebrew/include/opencv4
-/opt/homebrew/include/OpenEXR
-/opt/homebrew/opt/jpeg-turbo/include
+include path:<br>
+/opt/homebrew/include<br>
+/opt/homebrew/include/poppler/cpp<br>
+/opt/homebrew/include/SDL2<br>
+/opt/homebrew/include/openjpeg-2.4<br>
+/opt/homebrew/include/libde265<br>
+/opt/homebrew/include/opencv4<br>
+/opt/homebrew/include/OpenEXR<br>
+/opt/homebrew/opt/jpeg-turbo/include<br>
 
-lib path :
-/opt/homebrew/lib
-/opt/homebrew/opt/jpeg-turbo/lib
+lib path :<br>
+/opt/homebrew/lib<br>
+/opt/homebrew/opt/jpeg-turbo/lib<br>
 
 ### For all system
 
