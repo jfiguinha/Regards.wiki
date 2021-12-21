@@ -17,10 +17,6 @@ comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
 Go to project and execute ./compilation_linux_arch.sh
 
-The program will be compiled under RegardsViewer_linux\Release folder
-
-If you want debug it you can proceed with the installation of Codelite
-
 ## 3 - Download and compile CodeLite for Arch
 
 [codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
@@ -40,35 +36,21 @@ comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
 Go to project and execute ./compilation_linux.sh
 
-The program will be compiled under RegardsViewer_linux\Release folder
-
-If you want debug it you can proceed with the installation of Codelite
-
 ## **3 - Download and Install CodeLite**
 
 [codelite](https://codelite.org/)
-
-## **4 - Get OpenCL Driver**
-
-AMD SDK APP for OpenCL Driver if you need it 
-
-For Linux :
-
-https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
 
 # Compilation Wiki 
 
 ## **1 - Open Regards Project**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
-Set gcc as default compiler for MinGW 64 bit Compilers
+Set gcc as default compiler for intel
 Change option for this compiler under advanced Panel
 
 Go to Settings / Build Settings
 
-Choose MinGW 64bit and choose "advanced" tab
-
-Add -fopenmp to g++ compiler path
+Choose intel and choose "advanced" tab
 
 Include Path : 
 
