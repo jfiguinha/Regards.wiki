@@ -1,3 +1,7 @@
+# Download Intel OneAPI
+
+[Intel One API Donwload](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#gs.jyuzlb)
+
 # Installation Wiki Linux Arch
 
 ## **1 - Open a terminal**
@@ -20,15 +24,6 @@ If you want debug it you can proceed with the installation of Codelite
 ## 3 - Download and compile CodeLite for Arch
 
 [codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
-
-## **4 - Get OpenCL Driver**
-
-AMD SDK APP for OpenCL Driver if you need it 
-
-For Linux :
-
-https://sourceforge.net/projects/nicehashsgminerv5viptools/files/APP%20SDK%20A%20Complete%20Development%20Platform/
-
 
 # Installation Wiki Linux Mint - Ubuntu
 
