@@ -54,28 +54,28 @@ Choose intel and choose "advanced" tab
 
 Include Path : 
 
-/usr/include/pango-1.0<br>
-/usr/include/glib-2.0<br>
-/usr/lib/glib-2.0/include<br>
-/usr/lib/x86_64-linux-gnu/glib-2.0/include<br>
-/usr/include/cairo<br>
-/usr/include/SDL2<br>
-/usr/include<br>
-/usr/include/harfbuzz<br>
-$${HOME}/intel/oneapi/tbb/latest/include<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265<br>
-$${HOME}/ffmpeg_build/include<br>
+$${HOME}/intel/oneapi/tbb/latest/include
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265
+$${HOME}/ffmpeg_build/include
+/usr/include/pango-1.0
+/usr/include/glib-2.0
+/usr/lib/glib-2.0/include
+/usr/lib/x86_64-linux-gnu/glib-2.0/include
+/usr/include/cairo
+/usr/include/SDL2
+/usr/include
+/usr/include/harfbuzz
 
 
 Lib Path :
-/usr/lib/x86_64-linux-gnu<br>
-$${HOME}/intel/oneapi/tbb/latest/lib/intel64/gcc4.8<br>
-$${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
-$${HOME}/ffmpeg_build/lib<br>
+$${HOME}/intel/oneapi/tbb/latest/lib/intel64/gcc4.8
+$${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib
+$${HOME}/ffmpeg_build/lib
+/usr/lib/x86_64-linux-gnu
 
 
 ## **2 - Compilation of Regards**
