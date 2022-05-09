@@ -70,13 +70,12 @@ $${HOME}/ffmpeg_build/include<br>
 /usr/include/harfbuzz<br>
 
 
-Lib Path :
+Lib Path :<br>
+/usr/lib/x86_64-linux-gnu<br>
 $${HOME}/intel/oneapi/tbb/latest/lib/intel64/gcc4.8<br>
 $${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
 $${HOME}/ffmpeg_build/lib<br>
-/usr/lib/x86_64-linux-gnu<br>
-
 
 ## **2 - Compilation of Regards**
 
