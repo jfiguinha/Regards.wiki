@@ -77,7 +77,7 @@ $${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
 $${HOME}/ffmpeg_build/lib<br>
 
-## **3 - Change compiler path to use intel c++ oneapi compiler**
+## **2 - Change compiler path to use intel c++ oneapi compiler**
 
 c++ compiler : $HOME/intel/oneapi/compiler/latest/linux/bin/icpx<br>
 c compiler : $HOME/intel/oneapi/compiler/latest/linux/bin/icx<br>
@@ -85,7 +85,7 @@ Linker : /home/figuinha/intel/oneapi/compiler/latest/linux/bin/icpx<br>
 Shared Object : /home/figuinha/intel/oneapi/compiler/latest/linux/bin/icpx -shared -fPIC<br>
 Archive : /home/figuinha/intel/oneapi/compiler/latest/linux/bin-llvm/llvm-ar rcu<br>
 
-## **2 - Compilation of Regards**
+## **3 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_linux Project
