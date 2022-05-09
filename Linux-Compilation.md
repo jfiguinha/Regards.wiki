@@ -79,11 +79,11 @@ $${HOME}/ffmpeg_build/lib<br>
 
 ## **2 - Change compiler path to use intel c++ oneapi compiler**
 
-c++ compiler : $HOME/intel/oneapi/compiler/latest/linux/bin/icpx<br>
-c compiler : $HOME/intel/oneapi/compiler/latest/linux/bin/icx<br>
-Linker : /home/figuinha/intel/oneapi/compiler/latest/linux/bin/icpx<br>
-Shared Object : /home/figuinha/intel/oneapi/compiler/latest/linux/bin/icpx -shared -fPIC<br>
-Archive : /home/figuinha/intel/oneapi/compiler/latest/linux/bin-llvm/llvm-ar rcu<br>
+c++ compiler : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx<br>
+c compiler : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icx<br>
+Linker : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx<br>
+Shared Object : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx -shared -fPIC<br>
+Archive : $${HOME}/intel/oneapi/compiler/latest/linux/bin-llvm/llvm-ar rcu<br>
 
 ## **3 - Compilation of Regards**
 
