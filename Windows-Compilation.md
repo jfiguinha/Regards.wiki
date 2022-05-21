@@ -60,17 +60,17 @@ file : vcpkg/installed/x64-windows/include/tesseract/ocrclass.h
 
 Need to comment in Tesseract file : tesscallback.h
 
-// Specified by TR1 [4.7.2] Reference modifications.
-template <class T>
-struct remove_reference;
-template <typename T>
-struct remove_reference {
-  using type = T;
-};
-template <typename T>
-struct remove_reference<T&> {
-  using type = T;
-};
+`// Specified by TR1 [4.7.2] Reference modifications.`
+`template <class T>`
+`struct remove_reference;`
+`template <typename T>`
+`struct remove_reference {`
+  `using type = T;`
+`};`
+`template <typename T>`
+`struct remove_reference<T&> {`
+  `using type = T;`
+`};`
 
 ### RegardsViewer Installation ###
 
