@@ -18,6 +18,10 @@ Install Intel OneAPI
 
 https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html
 
+Windows 10 SDK 10.0.17663
+
+https://go.microsoft.com/fwlink/p/?LinkID=2033908
+
 ### Package Installation with vcpkg ###
 
 install vcpkg into libextern folder
@@ -45,6 +49,10 @@ Enter into libextern\heif-master\build and Run cmake_MSVS2022_Win64.bat
 Open heif.sln
 
 Compile project in Debug and Release in x64
+
+### Comment include line ###
+
+
 
 ### RegardsViewer Installation ###
 
