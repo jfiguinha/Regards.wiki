@@ -52,7 +52,11 @@ Compile project in Debug and Release in x64
 
 ### Comment include line ###
 
+Need to comment #include <winsock2.h>
 
+file : vcpkg/installed/x64-windows/include/libraw/libraw_datastream.h
+
+file : vcpkg/installed/x64-windows/include/tesseract/ocrclass.h
 
 ### RegardsViewer Installation ###
 
