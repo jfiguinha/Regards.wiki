@@ -54,11 +54,12 @@ Choose intel and choose "advanced" tab
 
 Include Path : 
 
-$${HOME}/intel/oneapi/tbb/latest/include<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include<br>
+$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2021.7.0/include<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/include<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/poppler/cpp<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include/libde265<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/include<br>
 $${HOME}/ffmpeg_build/include<br>
 /usr/include/pango-1.0<br>
 /usr/include/glib-2.0<br>
@@ -71,11 +72,13 @@ $${HOME}/ffmpeg_build/include<br>
 
 
 Lib Path :<br>
-/usr/lib/x86_64-linux-gnu<br>
-$${HOME}/intel/oneapi/tbb/latest/lib/intel64/gcc4.8<br>
+$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2021.7.0/lib/intel64/gcc4.8<br>
 $${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/lib<br>
+$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/lib/manual-link/opencv4_thirdparty<br>
 $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
 $${HOME}/ffmpeg_build/lib<br>
+/usr/lib/x86_64-linux-gnu<br>
 
 ## **2 - Change compiler path to use intel c++ oneapi compiler**
 
