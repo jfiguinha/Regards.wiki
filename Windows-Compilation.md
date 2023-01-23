@@ -14,10 +14,6 @@ CMake for windows :
 
 https://cmake.org/download/
 
-Install Intel OneAPI
-
-https://software.intel.com/content/www/us/en/develop/tools/oneapi/base-toolkit/download.html
-
 Windows 10 SDK 10.0.17663
 
 https://go.microsoft.com/fwlink/p/?LinkID=2033908
@@ -49,28 +45,6 @@ Enter into libextern\heif-master\build and Run cmake_MSVS2022_Win64.bat
 Open heif.sln
 
 Compile project in Debug and Release in x64
-
-### Comment include line ###
-
-Need to comment #include <winsock2.h>
-
-file : vcpkg/installed/x64-windows/include/libraw/libraw_datastream.h
-
-file : vcpkg/installed/x64-windows/include/tesseract/ocrclass.h
-
-Need to comment in Tesseract file : tesscallback.h
-
-`// Specified by TR1 [4.7.2] Reference modifications.`
-`template <class T>`
-`struct remove_reference;`
-`template <typename T>`
-`struct remove_reference {`
-  `using type = T;`
-`};`
-`template <typename T>`
-`struct remove_reference<T&> {`
-  `using type = T;`
-`};`
 
 ### RegardsViewer Installation ###
 
