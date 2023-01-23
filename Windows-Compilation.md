@@ -2,7 +2,7 @@
 
 ## Compilation under Windows : 
 
-## Compilation with Visual Studio 2022 Community and Intel One API
+## Compilation with Visual Studio 2022 Community
 
 ### Installation ###
 
