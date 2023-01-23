@@ -1,7 +1,3 @@
-# Download Intel OneAPI
-
-[Intel One API Donwload](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#gs.jyuzlb)
-
 # Installation Wiki Linux Arch
 
 ## **1 - Open a terminal**
@@ -80,15 +76,7 @@ $${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/li
 $${HOME}/ffmpeg_build/lib<br>
 /usr/lib/x86_64-linux-gnu<br>
 
-## **2 - Change compiler path to use intel c++ oneapi compiler**
-
-c++ compiler : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx<br>
-c compiler : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icx<br>
-Linker : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx<br>
-Shared Object : $${HOME}/intel/oneapi/compiler/latest/linux/bin/icpx -shared -fPIC<br>
-Archive : $${HOME}/intel/oneapi/compiler/latest/linux/bin-llvm/llvm-ar rcu<br>
-
-## **3 - Compilation of Regards**
+## **2 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Compile under RegardsViewer_exe RegardsViewer_linux Project
