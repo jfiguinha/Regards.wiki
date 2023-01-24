@@ -9,10 +9,6 @@ git clone https://github.com/jfiguinha/Regards.git
 
 comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
-## **2 - Install Compiler and library tools :**
-
-Go to project and execute ./compilation_linux_arch.sh
-
 ## 3 - Download and compile CodeLite for Arch
 
 [codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
