@@ -68,13 +68,12 @@ $${HOME}/ffmpeg_build/include
 /usr/include/harfbuzz
 
 Lib Path :<br>
-$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2021.7.0/lib/intel64/gcc4.8<br>
-$${HOME}/intel/oneapi/compiler/latest/linux/compiler/lib/intel64/<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/lib<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/lib/manual-link/opencv4_thirdparty<br>
-$${HOME}/developpement/git/Regards/libextern/vcpkg-master/installed/x64-linux/lib<br>
-$${HOME}/ffmpeg_build/lib<br>
-/usr/lib/x86_64-linux-gnu<br>
+$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2021.7.0/lib/intel64/gcc4.8
+$${HOME}/developpement/git/Regards/libextern/vcpkg-2022.08.15/installed/x64-linux/lib
+$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/lib
+$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/lib/manual-link/opencv4_thirdparty
+$${HOME}/ffmpeg_build/lib
+/usr/lib/x86_64-linux-gnu
 
 ## **2 - Compilation of Regards**
 
