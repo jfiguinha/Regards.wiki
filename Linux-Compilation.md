@@ -42,18 +42,18 @@ Install Toolkit and DNN :
 
 Download and install this file for ubuntu 22 : 
 
-`cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb`
-`cuda-keyring_1.1-1_all.deb`
-`cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb`
+`cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb`<br>
+`cuda-keyring_1.1-1_all.deb`<br>
+`cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb`<br>
 
 [Cuda Installation](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu)
 
-`sudo dpkg -i cuda-keyring_1.1-1_all.deb`
-`sudo apt install gcc-10`
-`sudo apt install nvidia-cuda-toolkit`
-`sudo apt install libcudnn8`
-`sudo apt install libcudnn8-dev`
-`sudo apt install libcudnn8-samples`
+`sudo dpkg -i cuda-keyring_1.1-1_all.deb`<br>
+`sudo apt install gcc-10`<br>
+`sudo apt install nvidia-cuda-toolkit`<br>
+`sudo apt install libcudnn8`<br>
+`sudo apt install libcudnn8-dev`<br>
+`sudo apt install libcudnn8-samples`<br>
 
 # Compilation Wiki 
 
