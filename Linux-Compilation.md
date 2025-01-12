@@ -7,8 +7,6 @@ Clone Project :
 
 git clone https://github.com/jfiguinha/Regards.git
 
-comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
-
 Download the cuda missing dll for compilation
 [Cuda dll](https://github.com/jfiguinha/RegardsModel/releases/download/v1.0/cuda_dll.tar.gz)
 
