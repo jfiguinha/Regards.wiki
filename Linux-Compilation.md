@@ -99,7 +99,7 @@ Add in Templates tab : New file template for cu<br>
 
 File Extension : cu<br>
 Type : Source<br>
-Pattern : /usr/local/cuda/bin/nvcc -std=c++14 $(SourceSwitch) "$(FileFullPath)" $(ObjectSwitch)$(IntermediateDirectory)/$(ObjectName)$(ObjectSuffix) $(IncludePath)<br>
+Pattern : `/usr/local/cuda/bin/nvcc -std=c++14 $(SourceSwitch) "$(FileFullPath)" $(ObjectSwitch)$(IntermediateDirectory)/$(ObjectName)$(ObjectSuffix) $(IncludePath)`<br>
 
 ## **2 - Compilation of Regards**
 
