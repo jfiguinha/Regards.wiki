@@ -13,7 +13,7 @@ comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
 [codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
 
-# Installation Wiki Linux Mint - Ubuntu
+# Installation Wiki Linux Mint - Ubuntu 22 or linux mint 21
 
 ## **1 - Open a terminal**
 Run this command to be up to date
