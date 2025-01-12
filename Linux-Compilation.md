@@ -34,13 +34,14 @@ Go to project and execute ./compilation_linux.sh
 
 # Cuda Installation wiki
 
-First apply quick start guide
+First apply quick start guide : 
 
 [Quick Nvidia Install](https://docs.nvidia.com/cuda/cuda-quick-start-guide/index.html)
 
-Install Toolkit and DNN
+Install Toolkit and DNN : 
 
-Download and install this file for ubuntu 22
+Download and install this file for ubuntu 22 : 
+
 `cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb`
 `cuda-keyring_1.1-1_all.deb`
 `cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb`
