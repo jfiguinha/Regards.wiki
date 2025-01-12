@@ -24,6 +24,11 @@ git clone https://github.com/jfiguinha/Regards.git
 
 comment in the opencv_modules.hpp with //#define HAVE_OPENCV_STITCHING
 
+Download the cuda missing dll for compilation
+[Cuda dll](https://github.com/jfiguinha/RegardsModel/releases/download/v1.0/cuda_dll.tar.gz)
+
+Decompress under cuda_dll folder under libextern
+
 ## **2 - Install Compiler and library tools :**
 
 Go to project and execute ./compilation_linux.sh
@@ -62,6 +67,7 @@ Download and install this file for ubuntu 22 :
 On the root of the source code Folder, open Regards.wokspace under CodeLite
 Set gcc as default compiler for intel
 Change option for this compiler under advanced Panel
+
 
 Go to Settings / Build Settings
 
