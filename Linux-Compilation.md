@@ -46,22 +46,22 @@ Choose intel and choose "advanced" tab
 
 Include Path : 
 
-$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2022.0.0/include
-$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/Imath
-$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/libde265
-$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler
-$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler/cpp
-$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include
-$${HOME}/ffmpeg_build/include
-/usr/include/pango-1.0
-/usr/local/cuda/include
-/usr/include/glib-2.0
-/usr/lib/glib-2.0/include
-/usr/lib/x86_64-linux-gnu/glib-2.0/include
-/usr/include/cairo
-/usr/include/SDL2
-/usr/include
-/usr/include/harfbuzz
+`$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2022.0.0/include`
+`$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/Imath`
+`$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/libde265`
+`$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler`
+`$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler/cpp`
+`$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include`
+`$${HOME}/ffmpeg_build/include`
+`/usr/include/pango-1.0`
+`/usr/local/cuda/include`
+`/usr/include/glib-2.0`
+`/usr/lib/glib-2.0/include`
+`/usr/lib/x86_64-linux-gnu/glib-2.0/include`
+`/usr/include/cairo`
+`/usr/include/SDL2`
+`/usr/include`
+`/usr/include/harfbuzz`
 
 Lib Path :<br>
 $${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2022.0.0/lib/intel64/gcc4.8
