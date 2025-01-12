@@ -94,6 +94,13 @@ Lib Path :<br>
 `/usr/local/cuda/lib64`
 `/usr/lib/x86_64-linux-gnu`
 
+Do the same for cuda compiler<br>
+Add in Templates tab : New file template for cu<br>
+
+File Extension : cu<br>
+Type : Source<br>
+Pattern : /usr/local/cuda/bin/nvcc -std=c++14 $(SourceSwitch) "$(FileFullPath)" $(ObjectSwitch)$(IntermediateDirectory)/$(ObjectName)$(ObjectSuffix) $(IncludePath)<br>
+
 ## **2 - Compilation of Regards**
 
 On the root of the source code Folder, open Regards.wokspace under CodeLite
