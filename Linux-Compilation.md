@@ -1,16 +1,3 @@
-# Installation Wiki Linux Arch
-
-## **1 - Open a terminal**
-Run this command to be up to date
-
-Clone Project :
-
-git clone https://github.com/jfiguinha/Regards.git
-
-## 3 - Download and compile CodeLite for Arch
-
-[codelite](https://repo.jkanetwork.com/repo/chaotic-aur/x86_64/)
-
 # Installation Wiki Linux Mint - Ubuntu 22 or linux mint 21
 
 ## **1 - Open a terminal**
