@@ -32,6 +32,28 @@ Go to project and execute ./compilation_linux.sh
 
 [codelite](https://codelite.org/)
 
+# Cuda Installation wiki
+
+First apply quick start guide
+
+[Quick Nvidia Install](https://docs.nvidia.com/cuda/cuda-quick-start-guide/index.html)
+
+Install Toolkit and DNN
+
+Download and install this file for ubuntu 22
+cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb
+cuda-keyring_1.1-1_all.deb
+cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb
+
+[Cuda Installation](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu)
+
+`sudo dpkg -i cuda-keyring_1.1-1_all.deb`
+`sudo apt install gcc-10`
+`sudo apt install nvidia-cuda-toolkit`
+`sudo apt install libcudnn8`
+`sudo apt install libcudnn8-dev`
+`sudo apt install libcudnn8-samples`
+
 # Compilation Wiki 
 
 ## **1 - Open Regards Project**
