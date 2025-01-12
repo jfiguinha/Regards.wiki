@@ -41,9 +41,9 @@ First apply quick start guide
 Install Toolkit and DNN
 
 Download and install this file for ubuntu 22
-cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb
-cuda-keyring_1.1-1_all.deb
-cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb
+`cuda-repo-ubuntu2204-12-6-local_12.6.3-560.35.05-1_amd64.deb`
+`cuda-keyring_1.1-1_all.deb`
+`cudnn-local-repo-cross-sbsa-ubuntu2204-8.9.7.29_1.0-1_all.deb`
 
 [Cuda Installation](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu)
 
