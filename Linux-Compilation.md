@@ -59,12 +59,13 @@ Choose intel and choose "advanced" tab
 Include Path : 
 
 `$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2022.0.0/include`
+`$${HOME}/ffmpeg_build/include`
+'$${HOME}/developpement/git/Regards/libextern/ffmpeg-master/include'
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/Imath`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/libde265`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include/poppler/cpp`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/include`
-`$${HOME}/ffmpeg_build/include`
 `/usr/include/pango-1.0`
 `/usr/local/cuda/include`
 `/usr/include/glib-2.0`
@@ -76,10 +77,11 @@ Include Path :
 `/usr/include/harfbuzz`
 
 Lib Path :<br>
+'$${HOME}/developpement/git/Regards/libextern/ffmpeg-master/lib'
+`$${HOME}/ffmpeg_build/lib`
 `$${HOME}/developpement/git/Regards/libextern/oneapi-tbb-2022.0.0/lib/intel64/gcc4.8`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/lib`
 `$${HOME}/developpement/git/Regards/libextern/vcpkg/installed/x64-linux/lib/manual-link/opencv4_thirdparty`
-`$${HOME}/ffmpeg_build/lib`
 `/usr/local/cuda/lib64`
 `/usr/lib/x86_64-linux-gnu`
 
